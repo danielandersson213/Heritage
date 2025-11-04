@@ -145,7 +145,7 @@ export default function NewsArticles() {
             </CardContent>
           </Card>
         ) : (
-          <Accordion type="single" collapsible className="space-y-4" defaultValue={filteredBooks[0]?.id}>
+          <Accordion type="single" collapsible className="space-y-4">
             {filteredBooks.map((book) => (
               <AccordionItem key={book.id} value={book.id} className="border rounded-lg" data-testid={`accordion-book-${book.id}`}>
                 <Card className="border-0">
