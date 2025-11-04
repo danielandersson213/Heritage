@@ -42,11 +42,11 @@ export default function Items() {
   const filteredItems = items?.filter((item) => {
     const searchLower = searchTerm.toLowerCase();
     const matchesSearch =
-      item.id.toLowerCase().includes(searchLower) ||
-      item.name.toLowerCase().includes(searchLower) ||
-      item.classification.toLowerCase().includes(searchLower) ||
-      item.description.toLowerCase().includes(searchLower) ||
-      item.category.toLowerCase().includes(searchLower);
+      item.id?.toLowerCase().includes(searchLower) ||
+      item.name?.toLowerCase().includes(searchLower) ||
+      item.classification?.toLowerCase().includes(searchLower) ||
+      item.description?.toLowerCase().includes(searchLower) ||
+      item.category?.toLowerCase().includes(searchLower);
     
     const matchesCategory = selectedCategory === "all" || item.category === selectedCategory;
     

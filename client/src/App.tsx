@@ -20,6 +20,8 @@ import SchoolDetail from "@/pages/SchoolDetail";
 import Booklets from "@/pages/Booklets";
 import BookletDetail from "@/pages/BookletDetail";
 import Firefighters from "@/pages/Firefighters";
+import Items from "@/pages/Items";
+import ItemDetail from "@/pages/ItemDetail";
 import Resources from "@/pages/Resources";
 import Cinema from "@/pages/Cinema";
 import NewsArticles from "@/pages/NewsArticles";
@@ -56,6 +58,10 @@ function Router() {
       </Route>
       <Route path="/booklets" component={Booklets} />
       <Route path="/firefighters" component={Firefighters} />
+      <Route path="/items/:id">
+        {(params) => <ItemDetail />}
+      </Route>
+      <Route path="/items" component={Items} />
       <Route path="/cinema" component={Cinema} />
       <Route path="/news" component={NewsArticles} />
       <Route path="/people/:id">

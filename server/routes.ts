@@ -135,31 +135,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Get all items or filter by category (for other sections)
-  app.get("/api/items", async (req, res) => {
-    try {
-      const category = req.query.category as string | undefined;
-      const items = await storage.getItems(category);
-      res.json(items);
-    } catch (error) {
-      res.status(500).json({ error: "Failed to fetch items" });
-    }
-  });
-
-  // Get a single item by ID
-  app.get("/api/items/:id", async (req, res) => {
-    try {
-      const item = await storage.getItem(req.params.id);
-      if (!item) {
-        return res.status(404).json({ error: "Item not found" });
-      }
-      res.json(item);
-    } catch (error) {
-      res.status(500).json({ error: "Failed to fetch item" });
-    }
-  });
-
-  // Search items
+  // Search items (kept for other sections that might need it)
   app.get("/api/search", async (req, res) => {
     try {
       const query = req.query.q as string;
@@ -173,23 +149,6 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res.json(items);
     } catch (error) {
       res.status(500).json({ error: "Failed to search items" });
-    }
-  });
-
-  // Create a new item
-  app.post("/api/items", async (req, res) => {
-    try {
-      const result = insertItemSchema.safeParse(req.body);
-      if (!result.success) {
-        return res.status(400).json({ 
-          error: fromZodError(result.error).message 
-        });
-      }
-
-      const item = await storage.createItem(result.data);
-      res.status(201).json(item);
-    } catch (error) {
-      res.status(500).json({ error: "Failed to create item" });
     }
   });
 
