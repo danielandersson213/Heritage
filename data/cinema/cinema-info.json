@@ -1,0 +1,97 @@
+{
+  "history": {
+    "title": "History of Our Cinema",
+    "content": "The village cinema opened its doors in 1953, bringing the magic of movies to our small community. Built by local entrepreneur Anders Lindström, the cinema featured state-of-the-art projection equipment and seating for 250 patrons. For over four decades, it served as the cultural heart of the village, where families gathered every Saturday evening to escape into the world of film. The cinema underwent several renovations over the years, adding color projection in 1965 and modernizing the sound system in 1978. Despite facing competition from television and later VHS rentals, it remained a beloved institution until its closure in 1995. The building still stands today as a testament to the golden age of local cinema.",
+    "established": "1953",
+    "closed": "1995",
+    "capacity": "250 seats",
+    "owner": "Anders Lindström (1953-1975), Marie Bergström (1975-1995)"
+  },
+  "memories": [
+    {
+      "author": "Erik Johansson",
+      "year": "1960s",
+      "text": "I remember as a young boy, my father would take me every Saturday night. We'd arrive early to get the best seats in the middle rows. The smell of fresh popcorn, the red velvet curtains, and that magical moment when the lights dimmed - it was pure enchantment. I saw my first James Bond film there, and I was hooked forever."
+    },
+    {
+      "author": "Margareta Olsson",
+      "year": "1970s",
+      "text": "The cinema was where I had my first date with my husband, Lars. We saw 'The Godfather' in 1972. He was so nervous he spilled popcorn all over me! We laughed about it for years. Every anniversary, we'd try to see a movie together, right up until the cinema closed."
+    },
+    {
+      "author": "Gustaf Andersson",
+      "year": "1980s",
+      "text": "Working as the projectionist was the best job I ever had. I got to see every movie, sometimes multiple times. I learned to fix the projector when it jammed, splice film when it broke, and I knew exactly when to start the second reel. The kids would cheer when I got it perfect. Those were the days."
+    },
+    {
+      "author": "Lisa Pettersson",
+      "year": "1990s",
+      "text": "I was a teenager when the cinema closed. It felt like losing a piece of our village's soul. My friends and I had spent countless Friday and Saturday nights there, watching everything from action movies to romantic comedies. When they showed the last film in 1995, half the village turned up. There wasn't a dry eye in the house."
+    }
+  ],
+  "programs": [
+    {
+      "month": "January 1985",
+      "movies": [
+        {"date": "Jan 12", "title": "Back to the Future"},
+        {"date": "Jan 19", "title": "The Breakfast Club"},
+        {"date": "Jan 26", "title": "Rambo: First Blood Part II"}
+      ]
+    },
+    {
+      "month": "February 1985",
+      "movies": [
+        {"date": "Feb 2", "title": "Witness"},
+        {"date": "Feb 9", "title": "The Goonies"},
+        {"date": "Feb 16", "title": "Out of Africa"},
+        {"date": "Feb 23", "title": "Commando"}
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "title": "Grand Opening 1953",
+      "description": "The cinema's opening night with a crowd of villagers lined up outside",
+      "year": "1953",
+      "imageUrl": "/api/placeholder/cinema/opening-1953.jpg"
+    },
+    {
+      "title": "Saturday Night Crowd 1965",
+      "description": "Families queuing for tickets on a busy Saturday evening",
+      "year": "1965",
+      "imageUrl": "/api/placeholder/cinema/crowd-1965.jpg"
+    },
+    {
+      "title": "Projection Room 1978",
+      "description": "The projectionist at work with the newly upgraded sound system",
+      "year": "1978",
+      "imageUrl": "/api/placeholder/cinema/projection-1978.jpg"
+    },
+    {
+      "title": "Final Screening 1995",
+      "description": "The last movie shown before the cinema closed its doors",
+      "year": "1995",
+      "imageUrl": "/api/placeholder/cinema/final-1995.jpg"
+    }
+  ],
+  "newsArticles": [
+    {
+      "title": "New Cinema Brings Hollywood to Village",
+      "newspaper": "Local Gazette",
+      "date": "1953-03-15",
+      "excerpt": "The grand opening of our new cinema drew crowds from neighboring villages. Owner Anders Lindström promises the latest films and comfortable seating for all."
+    },
+    {
+      "title": "Cinema Celebrates 25 Years",
+      "newspaper": "Village Times",
+      "date": "1978-03-20",
+      "excerpt": "A quarter century of entertainment! The village cinema marks its silver anniversary with a special screening of classic films and a celebration of community memories."
+    },
+    {
+      "title": "Last Reel: Cinema to Close After 42 Years",
+      "newspaper": "Regional News",
+      "date": "1995-11-30",
+      "excerpt": "An era ends as the village cinema announces closure. Rising costs and declining attendance force the beloved institution to shutter after more than four decades of service."
+    }
+  ]
+}
