@@ -9,6 +9,7 @@ import {
   NavigationMenuItem,
   NavigationMenuList,
   NavigationMenuTrigger,
+  NavigationMenuViewport,
 } from "@/components/ui/navigation-menu";
 
 const sections = {
@@ -54,34 +55,37 @@ export function Header({ onSearchClick }: { onSearchClick: () => void }) {
             </span>
           </Link>
 
-          <NavigationMenu className="hidden md:flex">
-            <NavigationMenuList>
-              {Object.entries(sections).map(([category, items]) => (
-                <NavigationMenuItem key={category}>
-                  <NavigationMenuTrigger data-testid={`nav-${category.toLowerCase().replace(/\s+/g, '-')}`}>
-                    {category}
-                  </NavigationMenuTrigger>
-                  <NavigationMenuContent>
-                    <div className="grid w-[400px] gap-3 p-4">
-                      {items.map((item) => (
-                        <Link
-                          key={item.path}
-                          href={item.path}
-                          data-testid={`link-${item.name.toLowerCase().replace(/\s+/g, '-')}`}
-                        >
-                          <div className="block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none hover-elevate">
-                            <div className="text-sm font-medium leading-none">
-                              {item.name}
+          <div className="relative hidden md:flex">
+            <NavigationMenu>
+              <NavigationMenuList>
+                {Object.entries(sections).map(([category, items]) => (
+                  <NavigationMenuItem key={category}>
+                    <NavigationMenuTrigger data-testid={`nav-${category.toLowerCase().replace(/\s+/g, '-')}`}>
+                      {category}
+                    </NavigationMenuTrigger>
+                    <NavigationMenuContent>
+                      <div className="grid w-[400px] gap-3 p-4">
+                        {items.map((item) => (
+                          <Link
+                            key={item.path}
+                            href={item.path}
+                            data-testid={`link-${item.name.toLowerCase().replace(/\s+/g, '-')}`}
+                          >
+                            <div className="block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none hover-elevate">
+                              <div className="text-sm font-medium leading-none">
+                                {item.name}
+                              </div>
                             </div>
-                          </div>
-                        </Link>
-                      ))}
-                    </div>
-                  </NavigationMenuContent>
-                </NavigationMenuItem>
-              ))}
-            </NavigationMenuList>
-          </NavigationMenu>
+                          </Link>
+                        ))}
+                      </div>
+                    </NavigationMenuContent>
+                  </NavigationMenuItem>
+                ))}
+              </NavigationMenuList>
+              <NavigationMenuViewport />
+            </NavigationMenu>
+          </div>
 
           <div className="flex items-center gap-2">
             <Button
