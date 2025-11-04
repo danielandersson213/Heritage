@@ -31,7 +31,13 @@ const sections = {
   ],
   "Community & People": [
     { name: "People", path: "/people" },
-    { name: "School", path: "/school" },
+    { name: "Nicknames", path: "/nicknames" },
+    { name: "Schools", path: "/school" },
+    { name: "Confirmands", path: "/confirmands" },
+    { name: "Emigrated", path: "/emigrated" },
+  ],
+  "Resources": [
+    { name: "External Links", path: "/resources" },
   ],
 };
 

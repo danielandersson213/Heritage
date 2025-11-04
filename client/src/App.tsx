@@ -12,6 +12,11 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import Villages from "@/pages/Villages";
 import VillageDetail from "@/pages/VillageDetail";
+import Confirmands from "@/pages/Confirmands";
+import Emigrated from "@/pages/Emigrated";
+import Nicknames from "@/pages/Nicknames";
+import Schools from "@/pages/Schools";
+import Resources from "@/pages/Resources";
 
 function Router() {
   return (
@@ -19,6 +24,11 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/villages" component={Villages} />
       <Route path="/villages/:id" component={VillageDetail} />
+      <Route path="/confirmands" component={Confirmands} />
+      <Route path="/emigrated" component={Emigrated} />
+      <Route path="/nicknames" component={Nicknames} />
+      <Route path="/school" component={Schools} />
+      <Route path="/resources" component={Resources} />
       <Route component={NotFound} />
     </Switch>
   );
