@@ -20,7 +20,10 @@ Preferred communication style: Simple, everyday language.
 - Responsive layouts with Tailwind CSS utility classes
 - Theme support (light/dark mode) via context-based theming
 
-**Routing**: Wouter for lightweight client-side routing, handling navigation between villages, cinema, schools, confirmands, emigrated records, nicknames, and resources.
+**Routing**: Wouter for lightweight client-side routing, handling navigation between:
+- Villages (list view and individual village detail pages with tabbed sections for Buildings, Businesses, and People)
+- Cinema (comprehensive page with movie showings by year, programs, statistics, photos/news, and history/memories)
+- Schools, Confirmands, Emigrated records, Nicknames, Resources (general item-based pages)
 
 **State Management**: TanStack Query (React Query) for server state management, providing caching, background updates, and optimistic UI updates. No global client state management beyond query cache.
 
@@ -37,9 +40,16 @@ Preferred communication style: Simple, everyday language.
 **Server Framework**: Express.js with TypeScript, serving both API endpoints and static frontend assets.
 
 **API Design**: RESTful API with resource-based endpoints:
-- `/api/villages` - Village CRUD operations
+- `/api/villages` - Village CRUD operations (67 villages)
 - `/api/villages/:id` - Individual village with related buildings, businesses, and residents
-- `/api/items` - General historical items (cinema, firefighters, etc.) with category filtering
+- `/api/villages/:id/buildings` - Buildings for specific village
+- `/api/villages/:id/businesses` - Businesses for specific village
+- `/api/villages/:id/residents` - Residents (people) for specific village
+- `/api/cinema/years` - Available years of cinema showings
+- `/api/cinema/showings/:year` - Movie showings for specific year from CSV
+- `/api/cinema/info` - Cinema history, memories, programs, photos from JSON
+- `/api/cinema/statistics` - Calculated statistics across all cinema data
+- `/api/items` - General historical items with category filtering
 - `/api/search` - Cross-category search functionality
 
 **Request/Response Flow**:
@@ -54,25 +64,38 @@ Preferred communication style: Simple, everyday language.
 
 ### Data Storage
 
-**Database**: PostgreSQL via Neon serverless driver for connection pooling and edge compatibility.
+**Hybrid Storage Strategy**: The application uses both in-memory storage (MemStorage) and file-based storage depending on the data type:
 
-**ORM**: Drizzle ORM chosen for:
-- Type-safe database queries
-- Zero runtime overhead
-- SQL-like query syntax
-- Excellent TypeScript integration
-- Lightweight compared to alternatives
+**Villages Data** (MemStorage):
+- 67 villages with nested hierarchical data
+- Schema-based validation using Drizzle ORM types
+- In-memory storage for fast access and development
+- Schema includes:
+  - `villages`: Core village information (name, description, history, demographics)
+  - `villageBuildings`: Historical buildings linked to villages
+  - `villageBusinesses`: Historical businesses linked to villages  
+  - `villageResidents`: Historical residents (people/nicknames) linked to villages
 
-**Schema Design**:
-- `villages` table: Core village information (name, description, history, demographics)
-- `village_buildings` table: Historical buildings linked to villages
-- `village_businesses` table: Historical businesses linked to villages  
-- `village_residents` table: Historical residents linked to villages
-- `items` table: General historical items with category field for polymorphic content (cinema, firefighters, schools, etc.)
+**Cinema Data** (File-based):
+- CSV files for movie showings organized by year (data/cinema/showings/)
+  - Format: date, weekday, time, title, visitors, poster
+  - Years 1953-1995 with historical screening data
+- JSON file for supplementary cinema data (data/cinema/cinema-info.json)
+  - History: Cinema establishment, closure, ownership details
+  - Memories: Personal recollections from community members
+  - Programs: Monthly movie schedules historically distributed
+  - Photos: Historical photographs with descriptions
+  - News Articles: Press coverage of the cinema
+
+**CSV Parsing**: Uses `csv-parse` library for efficient parsing of CSV files into JavaScript objects.
 
 **Type Safety**: Shared schema definitions between client and server using `drizzle-zod` for automatic Zod schema generation from Drizzle tables.
 
-**Migration Strategy**: Drizzle Kit for schema migrations, with migrations stored in `/migrations` directory.
+**API Integration**: Backend routes read directly from CSV/JSON files and calculate statistics on-the-fly:
+- `/api/cinema/years` - Lists available years from CSV filenames
+- `/api/cinema/showings/:year` - Parses and returns specific year's data
+- `/api/cinema/info` - Returns all supplementary data from JSON
+- `/api/cinema/statistics` - Aggregates data across all CSV files for visitor trends
 
 ### Authentication & Authorization
 
@@ -132,6 +155,34 @@ Currently not implemented - the application appears to be public-facing with no 
 
 **Type Sharing**: Database schema types exported from shared directory, consumed by both client and server for end-to-end type safety.
 
-**In-Memory Storage Fallback**: `MemStorage` class provides in-memory data storage option alongside database storage, useful for development and testing.
+**File-Based Data for Historical Records**: Cinema data uses CSV files for tabular data (movie showings) and JSON for complex structured data (history, memories, programs), allowing easy data updates without database migrations.
+
+**Success Indicators**: Cinema page implements visual success/failure indicators based on visitor counts (>75 = successful/green, <10 = failure/red, moderate otherwise).
+
+**Dynamic Statistics**: Statistics are calculated on-the-fly from CSV data, including visitors by year/month, most/least visited movies, and most frequently shown films.
 
 **Heritage-First Design**: Design guidelines emphasize dignified presentation of historical content with careful typography, spacing, and visual hierarchy choices inspired by museum and archive websites.
+
+## Key Features
+
+### Villages Section
+- 67 individual villages with hierarchical data structure
+- Each village contains:
+  - Buildings (with type, year built, address, status, history)
+  - Businesses (with type, owner, years active, location, history)
+  - People/Residents (with nicknames, occupation, years resident, biography)
+- Search and filtering capabilities
+- Tabbed interface for organized content presentation
+
+### Cinema Section  
+- Movie showings from 1953-1995 organized by year
+- Success/failure indicators based on attendance
+- Programs section showing historical monthly movie schedules
+- Comprehensive statistics:
+  - Visitors by year and month
+  - Most/least visited movies
+  - Most frequently shown films
+  - Total showings and visitors with averages
+- Historical photos and news articles
+- Cinema history and personal memories from community members
+- All data stored in CSV (showings) and JSON (metadata) files
