@@ -448,28 +448,28 @@
       "title": "Original Fire Station 1912",
       "year": 1912,
       "description": "The first fire station building in Stora Byn with founding members and horse-drawn equipment",
-      "filename": "station_1912.png"
+      "filename": "1912_fire_station_photo_bbd7f484.png"
     },
     {
       "id": "photo-2",
       "title": "First Motorized Fire Truck 1925",
       "year": 1925,
       "description": "Brigade members with the newly acquired motorized fire truck, replacing the horse-drawn wagon",
-      "filename": "truck_1925.png"
+      "filename": "1925_motorized_truck_photo_3dc53f81.png"
     },
     {
       "id": "photo-3",
       "title": "Training Exercise 1950s",
       "year": 1955,
       "description": "Firefighters conducting training with the new equipment and modern techniques",
-      "filename": "training_1950s.png"
+      "filename": "1950s_training_exercise_photo_5c767846.png"
     },
     {
       "id": "photo-4",
       "title": "Modern Fleet 2003",
       "year": 2003,
       "description": "Current fire station with modern fleet of vehicles and equipment",
-      "filename": "fleet_2003.png"
+      "filename": "2003_modern_fleet_photo_ca6cca2a.png"
     }
   ]
 }

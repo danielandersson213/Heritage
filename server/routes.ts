@@ -476,6 +476,18 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Firefighters routes
+  app.get("/api/firefighters", async (req, res) => {
+    try {
+      const firefightersPath = path.join(process.cwd(), "data", "firefighters", "firefighters.json");
+      const fileContent = await readFile(firefightersPath, "utf-8");
+      const data = JSON.parse(fileContent);
+      res.json(data);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch firefighters data" });
+    }
+  });
+
   const httpServer = createServer(app);
   return httpServer;
 }
