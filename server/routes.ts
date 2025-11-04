@@ -9,6 +9,9 @@ import {
   insertVillageResidentSchema,
 } from "@shared/schema";
 import { fromZodError } from "zod-validation-error";
+import { readFile, readdir } from "fs/promises";
+import { parse } from "csv-parse/sync";
+import path from "path";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Village routes
@@ -187,6 +190,112 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res.status(201).json(item);
     } catch (error) {
       res.status(500).json({ error: "Failed to create item" });
+    }
+  });
+
+  // Cinema routes - read from CSV/JSON files
+  app.get("/api/cinema/years", async (req, res) => {
+    try {
+      const showingsDir = path.join(process.cwd(), "data/cinema/showings");
+      const files = await readdir(showingsDir);
+      const years = files
+        .filter(f => f.endsWith(".csv"))
+        .map(f => f.replace(".csv", ""))
+        .sort();
+      res.json(years);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch years" });
+    }
+  });
+
+  app.get("/api/cinema/showings/:year", async (req, res) => {
+    try {
+      const year = req.params.year;
+      const filePath = path.join(process.cwd(), `data/cinema/showings/${year}.csv`);
+      const fileContent = await readFile(filePath, "utf-8");
+      const records = parse(fileContent, {
+        columns: true,
+        skip_empty_lines: true
+      });
+      res.json(records);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch showings" });
+    }
+  });
+
+  app.get("/api/cinema/info", async (req, res) => {
+    try {
+      const filePath = path.join(process.cwd(), "data/cinema/cinema-info.json");
+      const fileContent = await readFile(filePath, "utf-8");
+      const data = JSON.parse(fileContent);
+      res.json(data);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch cinema info" });
+    }
+  });
+
+  app.get("/api/cinema/statistics", async (req, res) => {
+    try {
+      const showingsDir = path.join(process.cwd(), "data/cinema/showings");
+      const files = await readdir(showingsDir);
+      
+      const allShowings: any[] = [];
+      for (const file of files) {
+        if (file.endsWith(".csv")) {
+          const filePath = path.join(showingsDir, file);
+          const fileContent = await readFile(filePath, "utf-8");
+          const records = parse(fileContent, {
+            columns: true,
+            skip_empty_lines: true
+          });
+          allShowings.push(...records);
+        }
+      }
+
+      // Calculate statistics
+      const visitorsByYear: Record<string, number> = {};
+      const visitorsByMonth: Record<string, number> = {};
+      const movieCounts: Record<string, number> = {};
+      const movieVisitors: Record<string, number> = {};
+
+      allShowings.forEach((showing) => {
+        const date = new Date(showing.date);
+        const year = date.getFullYear().toString();
+        const month = date.toLocaleString('en-US', { month: 'long' });
+        const visitors = parseInt(showing.visitors);
+
+        visitorsByYear[year] = (visitorsByYear[year] || 0) + visitors;
+        visitorsByMonth[month] = (visitorsByMonth[month] || 0) + visitors;
+        movieCounts[showing.title] = (movieCounts[showing.title] || 0) + 1;
+        movieVisitors[showing.title] = (movieVisitors[showing.title] || 0) + visitors;
+      });
+
+      const mostVisitedMovies = Object.entries(movieVisitors)
+        .map(([title, visitors]) => ({ title, visitors }))
+        .sort((a, b) => b.visitors - a.visitors)
+        .slice(0, 10);
+
+      const leastVisitedMovies = Object.entries(movieVisitors)
+        .map(([title, visitors]) => ({ title, visitors }))
+        .sort((a, b) => a.visitors - b.visitors)
+        .slice(0, 10);
+
+      const mostShownMovies = Object.entries(movieCounts)
+        .map(([title, count]) => ({ title, count }))
+        .sort((a, b) => b.count - a.count)
+        .slice(0, 10);
+
+      res.json({
+        visitorsByYear,
+        visitorsByMonth,
+        mostVisitedMovies,
+        leastVisitedMovies,
+        mostShownMovies,
+        totalShowings: allShowings.length,
+        totalVisitors: allShowings.reduce((sum, s) => sum + parseInt(s.visitors), 0),
+      });
+    } catch (error) {
+      res.status(500).json({ error: "Failed to calculate statistics" });
     }
   });
 
