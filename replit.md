@@ -23,6 +23,8 @@ Preferred communication style: Simple, everyday language.
 **Routing**: Wouter for lightweight client-side routing, handling navigation between:
 - Villages (list view and individual village detail pages with tabbed sections for Buildings, Businesses, and People)
 - Cinema (comprehensive page with movie showings by year, programs, statistics, photos/news, and history/memories)
+- News Articles (magazine clippings organized by scrapbook with search and category filtering)
+- People (genealogical register with individual detail pages showing family trees, marriages, and life events timelines)
 - Schools, Confirmands, Emigrated records, Nicknames, Resources (general item-based pages)
 
 **State Management**: TanStack Query (React Query) for server state management, providing caching, background updates, and optimistic UI updates. No global client state management beyond query cache.
@@ -49,6 +51,9 @@ Preferred communication style: Simple, everyday language.
 - `/api/cinema/showings/:year` - Movie showings for specific year from CSV
 - `/api/cinema/info` - Cinema history, memories, programs, photos from JSON
 - `/api/cinema/statistics` - Calculated statistics across all cinema data
+- `/api/newsarticles` - News articles organized by scrapbook from JSON
+- `/api/people` - People register with optional search parameter
+- `/api/people/:id` - Individual person with enriched family relationships
 - `/api/items` - General historical items with category filtering
 - `/api/search` - Cross-category search functionality
 
@@ -86,6 +91,21 @@ Preferred communication style: Simple, everyday language.
   - Programs: Monthly movie schedules historically distributed
   - Photos: Historical photographs with descriptions
   - News Articles: Press coverage of the cinema
+
+**News Articles Data** (File-based):
+- JSON file organizing articles by scrapbook (data/newsarticles/articles-by-book.json)
+  - Books: Collection metadata (title, description, year range)
+  - Articles: Title, category, keywords, date, source magazine
+  - Designed for thousands of articles across ~100 scrapbooks
+  - All scrapbooks collapsed by default for performance
+
+**People Data** (File-based):
+- JSON file with comprehensive genealogical records (data/people/people.json)
+  - Basic info: name, birth name (maiden), birth/death dates and places, occupation, biography, photo
+  - Family relationships: parents (father/mother IDs), siblings (array of IDs)
+  - Marriages: multiple marriages supported, each with spouse, marriage/end dates, children, notes
+  - Designed for thousands of people with multi-generational family trees
+  - Backend enriches data with full related person objects for easy navigation
 
 **CSV Parsing**: Uses `csv-parse` library for efficient parsing of CSV files into JavaScript objects.
 
@@ -186,3 +206,34 @@ Currently not implemented - the application appears to be public-facing with no 
 - Historical photos and news articles
 - Cinema history and personal memories from community members
 - All data stored in CSV (showings) and JSON (metadata) files
+
+### News Articles Section
+- Magazine and newspaper clippings organized by scrapbook/book
+- Collapsible accordion interface for ~100 scrapbooks (all collapsed by default)
+- Each article includes:
+  - Title, category, publication date, source magazine
+  - Keywords for enhanced searchability
+- Search functionality across titles, keywords, and magazines
+- Category filtering with visual badges
+- Designed to handle thousands of articles efficiently
+
+### People Register
+- Comprehensive genealogical database with thousands of individuals
+- Search by name, birth name (maiden name), or occupation
+- Individual detail pages featuring:
+  - Biography and life overview
+  - Birth and death information with dates and locations
+  - Photo display (when available)
+  - Parents and siblings with clickable links
+  - Multiple marriages support:
+    - Spouse details, marriage dates and locations
+    - Children from each marriage
+    - Marriage end information (divorce, death)
+    - Personal notes about relationships
+  - Life Events Timeline:
+    - Chronological view of major life events
+    - Events include: birth, parent/sibling births, marriages, child births, death
+    - Each event shows year, person's age at the time, and description
+    - Visual icons for different event types
+- Family tree navigation through clickable relationships
+- All data stored in JSON file format
