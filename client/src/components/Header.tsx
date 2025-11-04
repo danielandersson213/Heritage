@@ -26,9 +26,9 @@ const sections = {
   ],
   "Stories & Documents": [
     { name: "News Articles", path: "/news" },
+    { name: "Booklets", path: "/booklets" },
     { name: "Short Stories", path: "/stories" },
     { name: "Transcripts", path: "/transcripts" },
-    { name: "Booklets", path: "/booklets" },
   ],
   "Community & People": [
     { name: "People", path: "/people" },

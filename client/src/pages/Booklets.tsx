@@ -34,7 +34,7 @@ export default function Booklets() {
   const [search, setSearch] = useState("");
   
   const { data, isLoading } = useQuery<BookletsData>({
-    queryKey: ["/api/booklets", { search: search || undefined }],
+    queryKey: search ? ["/api/booklets", { search }] : ["/api/booklets"],
   });
 
   if (isLoading) {

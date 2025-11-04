@@ -216,7 +216,7 @@ export default function BookletDetail() {
                 <div>
                   <div className="text-sm font-medium mb-2">Contributors</div>
                   <div className="space-y-1">
-                    {[...new Set(booklet.articles.map(a => a.author))].map((author) => (
+                    {Array.from(new Set(booklet.articles.map(a => a.author))).map((author) => (
                       <div key={author} className="text-sm text-muted-foreground">
                         • {author}
                       </div>
@@ -232,7 +232,7 @@ export default function BookletDetail() {
               </CardHeader>
               <CardContent>
                 <div className="flex flex-wrap gap-2">
-                  {[...new Set(booklet.articles.flatMap(a => a.keywords))].sort().map((keyword) => (
+                  {Array.from(new Set(booklet.articles.flatMap(a => a.keywords))).sort().map((keyword) => (
                     <Badge key={keyword} variant="outline" className="text-xs">
                       {keyword}
                     </Badge>

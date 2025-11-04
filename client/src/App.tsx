@@ -17,6 +17,8 @@ import Emigrated from "@/pages/Emigrated";
 import Nicknames from "@/pages/Nicknames";
 import Schools from "@/pages/Schools";
 import SchoolDetail from "@/pages/SchoolDetail";
+import Booklets from "@/pages/Booklets";
+import BookletDetail from "@/pages/BookletDetail";
 import Resources from "@/pages/Resources";
 import Cinema from "@/pages/Cinema";
 import NewsArticles from "@/pages/NewsArticles";
@@ -48,6 +50,10 @@ function Router() {
         {(params) => <SchoolDetail />}
       </Route>
       <Route path="/school" component={Schools} />
+      <Route path="/booklets/:id">
+        {(params) => <BookletDetail />}
+      </Route>
+      <Route path="/booklets" component={Booklets} />
       <Route path="/cinema" component={Cinema} />
       <Route path="/news" component={NewsArticles} />
       <Route path="/people/:id">
