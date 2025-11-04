@@ -7,6 +7,12 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { BookOpen, Calendar, ArrowLeft, FileText, User, Hash, BookMarked } from "lucide-react";
 import { useState } from "react";
+import cover2024 from "@assets/generated_images/2024_booklet_cover_vintage_b6efa918.png";
+import cover2023 from "@assets/generated_images/2023_booklet_cover_classic_b16f94ff.png";
+import cover2022 from "@assets/generated_images/2022_booklet_cover_heritage_50954f9f.png";
+import cover2021 from "@assets/generated_images/2021_booklet_cover_antique_2950ffa1.png";
+import cover2020 from "@assets/generated_images/2020_booklet_cover_traditional_2eb7cef7.png";
+import cover2019 from "@assets/generated_images/2019_booklet_cover_vintage_c2bba19e.png";
 
 interface Article {
   id: string;
@@ -69,6 +75,17 @@ export default function BookletDetail() {
         );
       })
     : booklet.articles;
+
+  const coverImages: Record<string, string> = {
+    "2024_booklet_cover_vintage_b6efa918.png": cover2024,
+    "2023_booklet_cover_classic_b16f94ff.png": cover2023,
+    "2022_booklet_cover_heritage_50954f9f.png": cover2022,
+    "2021_booklet_cover_antique_2950ffa1.png": cover2021,
+    "2020_booklet_cover_traditional_2eb7cef7.png": cover2020,
+    "2019_booklet_cover_vintage_c2bba19e.png": cover2019,
+  };
+
+  const coverImageSrc = booklet.coverImage && coverImages[booklet.coverImage];
 
   return (
     <div className="min-h-screen bg-background">
@@ -187,6 +204,19 @@ export default function BookletDetail() {
           </div>
 
           <div className="space-y-6">
+            {coverImageSrc && (
+              <Card className="overflow-hidden">
+                <div className="aspect-[3/4] w-full bg-muted">
+                  <img 
+                    src={coverImageSrc} 
+                    alt={`Cover of ${booklet.title}`}
+                    className="w-full h-full object-cover"
+                    data-testid="img-booklet-cover"
+                  />
+                </div>
+              </Card>
+            )}
+            
             <Card>
               <CardHeader>
                 <CardTitle>Booklet Information</CardTitle>
