@@ -1,14 +1,9 @@
 import { useParams, Link } from "wouter";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, Calendar, MapPin, User, Package, Ruler, Info, History, Sparkles } from "lucide-react";
+import { ArrowLeft, Calendar, MapPin, User, Package, Ruler, Info } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 
 interface HistoricalItem {
@@ -85,9 +80,9 @@ export default function ItemDetail() {
   if (!item) {
     return (
       <div className="container mx-auto px-4 py-8">
-        <div className="border rounded-lg p-8 text-center">
+        <Card className="p-8 text-center">
           <p className="text-muted-foreground">Item not found</p>
-        </div>
+        </Card>
       </div>
     );
   }
@@ -122,247 +117,230 @@ export default function ItemDetail() {
         </div>
       </div>
 
-      <Accordion type="multiple" className="space-y-4">
-        <AccordionItem value="description" className="border rounded-lg px-6">
-          <AccordionTrigger className="hover:no-underline">
-            <div className="flex items-center gap-2 font-semibold">
-              <Info className="h-5 w-5" />
-              Description
-            </div>
-          </AccordionTrigger>
-          <AccordionContent className="pt-4">
-            <p className="text-muted-foreground leading-relaxed" data-testid="text-description">
-              {item.description}
-            </p>
-          </AccordionContent>
-        </AccordionItem>
+      <div className="grid gap-6 lg:grid-cols-3">
+        <div className="lg:col-span-2 space-y-6">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Info className="h-5 w-5" />
+                Description
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-muted-foreground leading-relaxed" data-testid="text-description">
+                {item.description}
+              </p>
+            </CardContent>
+          </Card>
 
-        <AccordionItem value="classification" className="border rounded-lg px-6">
-          <AccordionTrigger className="hover:no-underline">
-            <div className="flex items-center gap-2 font-semibold">
-              <Package className="h-5 w-5" />
-              Classification
-            </div>
-          </AccordionTrigger>
-          <AccordionContent className="pt-4 space-y-3">
-            <div>
-              <div className="text-sm font-medium">Category</div>
-              <div className="text-muted-foreground">{item.category}</div>
-            </div>
-            <Separator />
-            <div>
-              <div className="text-sm font-medium">Classification</div>
-              <div className="text-muted-foreground">{item.classification}</div>
-            </div>
-            {item.subClassification && (
-              <>
-                <Separator />
-                <div>
-                  <div className="text-sm font-medium">Sub-classification</div>
-                  <div className="text-muted-foreground">{item.subClassification}</div>
-                </div>
-              </>
-            )}
-          </AccordionContent>
-        </AccordionItem>
+          {item.culturalSignificance && (
+            <Card>
+              <CardHeader>
+                <CardTitle>Cultural Significance</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground leading-relaxed">
+                  {item.culturalSignificance}
+                </p>
+              </CardContent>
+            </Card>
+          )}
 
-        {item.materials && item.materials.length > 0 && (
-          <AccordionItem value="materials" className="border rounded-lg px-6">
-            <AccordionTrigger className="hover:no-underline">
-              <div className="font-semibold">Materials</div>
-            </AccordionTrigger>
-            <AccordionContent className="pt-4">
-              <div className="flex flex-wrap gap-2">
-                {item.materials.map((material, index) => (
-                  <Badge key={index} variant="outline">
-                    {material}
-                  </Badge>
-                ))}
-              </div>
-            </AccordionContent>
-          </AccordionItem>
-        )}
+          {item.useHistory && (
+            <Card>
+              <CardHeader>
+                <CardTitle>History of Use</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground leading-relaxed">
+                  {item.useHistory}
+                </p>
+              </CardContent>
+            </Card>
+          )}
 
-        {item.dimensions && Object.keys(item.dimensions).length > 0 && (
-          <AccordionItem value="dimensions" className="border rounded-lg px-6">
-            <AccordionTrigger className="hover:no-underline">
-              <div className="flex items-center gap-2 font-semibold">
-                <Ruler className="h-5 w-5" />
-                Dimensions
-              </div>
-            </AccordionTrigger>
-            <AccordionContent className="pt-4 space-y-2">
-              {Object.entries(item.dimensions).map(([key, value]) => (
-                <div key={key} className="flex justify-between">
-                  <span className="text-sm text-muted-foreground capitalize">
-                    {key.replace(/([A-Z])/g, ' $1').trim()}
-                  </span>
-                  <span className="text-sm font-medium">{value}</span>
-                </div>
-              ))}
-            </AccordionContent>
-          </AccordionItem>
-        )}
-
-        {(item.maker || item.origin) && (
-          <AccordionItem value="origin" className="border rounded-lg px-6">
-            <AccordionTrigger className="hover:no-underline">
-              <div className="flex items-center gap-2 font-semibold">
-                <MapPin className="h-5 w-5" />
-                Origin
-              </div>
-            </AccordionTrigger>
-            <AccordionContent className="pt-4 space-y-3">
-              {item.maker && (
-                <div>
-                  <div className="text-sm font-medium">Maker</div>
-                  <div className="text-muted-foreground">{item.maker}</div>
-                </div>
-              )}
-              {item.origin && (
-                <>
-                  {item.maker && <Separator />}
+          {item.provenance && (
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <User className="h-5 w-5" />
+                  Provenance
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-3">
+                {item.provenance.previousOwner && (
                   <div>
-                    <div className="text-sm font-medium">Place of Origin</div>
-                    <div className="text-muted-foreground">{item.origin}</div>
+                    <div className="text-sm font-medium">Previous Owner</div>
+                    <div className="text-muted-foreground">{item.provenance.previousOwner}</div>
                   </div>
-                </>
-              )}
-            </AccordionContent>
-          </AccordionItem>
-        )}
-
-        {item.culturalSignificance && (
-          <AccordionItem value="cultural" className="border rounded-lg px-6">
-            <AccordionTrigger className="hover:no-underline">
-              <div className="flex items-center gap-2 font-semibold">
-                <Sparkles className="h-5 w-5" />
-                Cultural Significance
-              </div>
-            </AccordionTrigger>
-            <AccordionContent className="pt-4">
-              <p className="text-muted-foreground leading-relaxed">
-                {item.culturalSignificance}
-              </p>
-            </AccordionContent>
-          </AccordionItem>
-        )}
-
-        {item.useHistory && (
-          <AccordionItem value="history" className="border rounded-lg px-6">
-            <AccordionTrigger className="hover:no-underline">
-              <div className="flex items-center gap-2 font-semibold">
-                <History className="h-5 w-5" />
-                History of Use
-              </div>
-            </AccordionTrigger>
-            <AccordionContent className="pt-4">
-              <p className="text-muted-foreground leading-relaxed">
-                {item.useHistory}
-              </p>
-            </AccordionContent>
-          </AccordionItem>
-        )}
-
-        {item.provenance && (
-          <AccordionItem value="provenance" className="border rounded-lg px-6">
-            <AccordionTrigger className="hover:no-underline">
-              <div className="flex items-center gap-2 font-semibold">
-                <User className="h-5 w-5" />
-                Provenance
-              </div>
-            </AccordionTrigger>
-            <AccordionContent className="pt-4 space-y-3">
-              {item.provenance.previousOwner && (
-                <div>
-                  <div className="text-sm font-medium">Previous Owner</div>
-                  <div className="text-muted-foreground">{item.provenance.previousOwner}</div>
-                </div>
-              )}
-              {item.provenance.village && (
-                <>
-                  {item.provenance.previousOwner && <Separator />}
+                )}
+                {item.provenance.village && (
                   <div>
                     <div className="text-sm font-medium">Village</div>
                     <div className="text-muted-foreground">{item.provenance.village}</div>
                   </div>
-                </>
-              )}
-              {item.provenance.acquisition && (
-                <>
-                  <Separator />
+                )}
+                {item.provenance.acquisition && (
                   <div>
                     <div className="text-sm font-medium">How Acquired</div>
                     <div className="text-muted-foreground">{item.provenance.acquisition}</div>
                   </div>
-                </>
-              )}
-              {item.provenance.donor && (
-                <>
-                  <Separator />
+                )}
+                {item.provenance.donor && (
                   <div>
                     <div className="text-sm font-medium">Donor</div>
                     <div className="text-muted-foreground">{item.provenance.donor}</div>
                   </div>
-                </>
-              )}
-              {item.provenance.acquisitionDate && (
-                <>
-                  <Separator />
+                )}
+                {item.provenance.acquisitionDate && (
                   <div>
                     <div className="text-sm font-medium">Acquisition Date</div>
                     <div className="text-muted-foreground">{item.provenance.acquisitionDate}</div>
                   </div>
+                )}
+              </CardContent>
+            </Card>
+          )}
+        </div>
+
+        <div className="space-y-6">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Package className="h-5 w-5" />
+                Classification
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <div>
+                <div className="text-sm font-medium">Category</div>
+                <div className="text-muted-foreground">{item.category}</div>
+              </div>
+              <Separator />
+              <div>
+                <div className="text-sm font-medium">Classification</div>
+                <div className="text-muted-foreground">{item.classification}</div>
+              </div>
+              {item.subClassification && (
+                <>
+                  <Separator />
+                  <div>
+                    <div className="text-sm font-medium">Sub-classification</div>
+                    <div className="text-muted-foreground">{item.subClassification}</div>
+                  </div>
                 </>
               )}
-            </AccordionContent>
-          </AccordionItem>
-        )}
+            </CardContent>
+          </Card>
 
-        <AccordionItem value="collection" className="border rounded-lg px-6">
-          <AccordionTrigger className="hover:no-underline">
-            <div className="flex items-center gap-2 font-semibold">
-              <Calendar className="h-5 w-5" />
-              Collection Information
-            </div>
-          </AccordionTrigger>
-          <AccordionContent className="pt-4 space-y-3">
-            {item.displayStatus && (
-              <div>
-                <div className="text-sm font-medium">Display Status</div>
-                <div className="text-muted-foreground">{item.displayStatus}</div>
-              </div>
-            )}
-            {item.location && (
-              <>
-                {item.displayStatus && <Separator />}
-                <div>
-                  <div className="text-sm font-medium">Location</div>
-                  <div className="text-muted-foreground">{item.location}</div>
+          {item.materials && item.materials.length > 0 && (
+            <Card>
+              <CardHeader>
+                <CardTitle>Materials</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <div className="flex flex-wrap gap-2">
+                  {item.materials.map((material, index) => (
+                    <Badge key={index} variant="outline">
+                      {material}
+                    </Badge>
+                  ))}
                 </div>
-              </>
-            )}
-            {item.catalogDate && (
-              <>
-                <Separator />
+              </CardContent>
+            </Card>
+          )}
+
+          {item.dimensions && Object.keys(item.dimensions).length > 0 && (
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <Ruler className="h-5 w-5" />
+                  Dimensions
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-2">
+                {Object.entries(item.dimensions).map(([key, value]) => (
+                  <div key={key} className="flex justify-between">
+                    <span className="text-sm text-muted-foreground capitalize">
+                      {key.replace(/([A-Z])/g, ' $1').trim()}
+                    </span>
+                    <span className="text-sm font-medium">{value}</span>
+                  </div>
+                ))}
+              </CardContent>
+            </Card>
+          )}
+
+          {(item.maker || item.origin) && (
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <MapPin className="h-5 w-5" />
+                  Origin
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-3">
+                {item.maker && (
+                  <div>
+                    <div className="text-sm font-medium">Maker</div>
+                    <div className="text-muted-foreground">{item.maker}</div>
+                  </div>
+                )}
+                {item.origin && (
+                  <div>
+                    <div className="text-sm font-medium">Place of Origin</div>
+                    <div className="text-muted-foreground">{item.origin}</div>
+                  </div>
+                )}
+              </CardContent>
+            </Card>
+          )}
+
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Calendar className="h-5 w-5" />
+                Collection Information
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              {item.displayStatus && (
                 <div>
-                  <div className="text-sm font-medium">Cataloged</div>
-                  <div className="text-muted-foreground">{item.catalogDate}</div>
+                  <div className="text-sm font-medium">Display Status</div>
+                  <div className="text-muted-foreground">{item.displayStatus}</div>
                 </div>
-              </>
-            )}
-            {item.cataloger && (
-              <>
-                <Separator />
-                <div>
-                  <div className="text-sm font-medium">Cataloger</div>
-                  <div className="text-muted-foreground">{item.cataloger}</div>
-                </div>
-              </>
-            )}
-          </AccordionContent>
-        </AccordionItem>
-      </Accordion>
+              )}
+              {item.location && (
+                <>
+                  <Separator />
+                  <div>
+                    <div className="text-sm font-medium">Location</div>
+                    <div className="text-muted-foreground">{item.location}</div>
+                  </div>
+                </>
+              )}
+              {item.catalogDate && (
+                <>
+                  <Separator />
+                  <div>
+                    <div className="text-sm font-medium">Cataloged</div>
+                    <div className="text-muted-foreground">{item.catalogDate}</div>
+                  </div>
+                </>
+              )}
+              {item.cataloger && (
+                <>
+                  <Separator />
+                  <div>
+                    <div className="text-sm font-medium">Cataloger</div>
+                    <div className="text-muted-foreground">{item.cataloger}</div>
+                  </div>
+                </>
+              )}
+            </CardContent>
+          </Card>
+        </div>
+      </div>
     </div>
   );
 }
