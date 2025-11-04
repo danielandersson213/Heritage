@@ -299,6 +299,18 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // News Articles routes
+  app.get("/api/newsarticles", async (req, res) => {
+    try {
+      const filePath = path.join(process.cwd(), "data/newsarticles/articles-by-book.json");
+      const fileContent = await readFile(filePath, "utf-8");
+      const data = JSON.parse(fileContent);
+      res.json(data);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch news articles" });
+    }
+  });
+
   const httpServer = createServer(app);
   return httpServer;
 }
