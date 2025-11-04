@@ -311,6 +311,64 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Booklets routes
+  app.get("/api/booklets", async (req, res) => {
+    try {
+      const filePath = path.join(process.cwd(), "data/booklets/booklets.json");
+      const fileContent = await readFile(filePath, "utf-8");
+      const data = JSON.parse(fileContent);
+      
+      const { search } = req.query;
+      
+      if (search && typeof search === 'string') {
+        const searchLower = search.toLowerCase();
+        const filtered = data.booklets.map((booklet: any) => {
+          const matchingArticles = booklet.articles.filter((article: any) => {
+            const titleMatch = article.title.toLowerCase().includes(searchLower);
+            const authorMatch = article.author.toLowerCase().includes(searchLower);
+            const keywordsMatch = article.keywords.some((kw: string) => 
+              kw.toLowerCase().includes(searchLower)
+            );
+            return titleMatch || authorMatch || keywordsMatch;
+          });
+          
+          if (matchingArticles.length > 0) {
+            return {
+              ...booklet,
+              articles: matchingArticles,
+              matchCount: matchingArticles.length
+            };
+          }
+          return null;
+        }).filter((booklet: any) => booklet !== null);
+        
+        res.json({ booklets: filtered });
+      } else {
+        res.json(data);
+      }
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch booklets" });
+    }
+  });
+
+  app.get("/api/booklets/:id", async (req, res) => {
+    try {
+      const filePath = path.join(process.cwd(), "data/booklets/booklets.json");
+      const fileContent = await readFile(filePath, "utf-8");
+      const data = JSON.parse(fileContent);
+      
+      const booklet = data.booklets.find((b: any) => b.id === req.params.id);
+      
+      if (!booklet) {
+        return res.status(404).json({ error: "Booklet not found" });
+      }
+      
+      res.json(booklet);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch booklet" });
+    }
+  });
+
   // Schools routes
   app.get("/api/schools", async (req, res) => {
     try {
