@@ -488,6 +488,18 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Emigrated routes
+  app.get("/api/emigrated", async (req, res) => {
+    try {
+      const emigratedPath = path.join(process.cwd(), "data", "emigrated", "emigrated.json");
+      const fileContent = await readFile(emigratedPath, "utf-8");
+      const data = JSON.parse(fileContent);
+      res.json(data.emigrated);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch emigrated data" });
+    }
+  });
+
   const httpServer = createServer(app);
   return httpServer;
 }
