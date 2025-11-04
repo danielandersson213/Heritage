@@ -311,6 +311,52 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Schools routes
+  app.get("/api/schools", async (req, res) => {
+    try {
+      const filePath = path.join(process.cwd(), "data/schools/schools.json");
+      const fileContent = await readFile(filePath, "utf-8");
+      const data = JSON.parse(fileContent);
+      res.json(data);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch schools" });
+    }
+  });
+
+  app.get("/api/schools/:id", async (req, res) => {
+    try {
+      const schoolsPath = path.join(process.cwd(), "data/schools/schools.json");
+      const schoolsContent = await readFile(schoolsPath, "utf-8");
+      const schoolsData = JSON.parse(schoolsContent);
+      
+      const school = schoolsData.schools.find((s: any) => s.id === req.params.id);
+      
+      if (!school) {
+        return res.status(404).json({ error: "School not found" });
+      }
+      
+      // Enrich teachers with person details
+      const peoplePath = path.join(process.cwd(), "data/people/people.json");
+      const peopleContent = await readFile(peoplePath, "utf-8");
+      const peopleData = JSON.parse(peopleContent);
+      
+      const enrichedTeachers = school.teachers.map((teacher: any) => {
+        const person = peopleData.people.find((p: any) => p.id === teacher.personId);
+        return {
+          ...teacher,
+          personDetails: person || null
+        };
+      });
+      
+      res.json({
+        ...school,
+        teachers: enrichedTeachers
+      });
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch school" });
+    }
+  });
+
   // People routes
   app.get("/api/people", async (req, res) => {
     try {

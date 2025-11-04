@@ -1,0 +1,109 @@
+{
+  "schools": [
+    {
+      "id": "school-1",
+      "name": "Stora Byn Primary School",
+      "location": "Stora Byn",
+      "founded": 1885,
+      "closed": null,
+      "type": "Primary School",
+      "description": "The oldest school in the region, serving the community of Stora Byn for over a century. The original building still stands and has been preserved as a historical landmark.",
+      "history": "Founded in 1885 to serve the growing farming community, Stora Byn Primary School has educated generations of local children. The school started with a single classroom and one teacher, but expanded over the years to accommodate up to 60 students. The building features traditional wooden construction with a distinctive bell tower that once called students to class.",
+      "teachers": [
+        {
+          "personId": "person-2",
+          "yearsActive": "1945-1975",
+          "subjects": ["General Education", "Reading", "Mathematics"]
+        },
+        {
+          "personId": "person-19",
+          "yearsActive": "2005-present",
+          "subjects": ["Primary Education", "Science"]
+        }
+      ]
+    },
+    {
+      "id": "school-2",
+      "name": "Lilla Byn Elementary School",
+      "location": "Lilla Byn",
+      "founded": 1892,
+      "closed": 1985,
+      "type": "Elementary School",
+      "description": "A small village school that served the Lilla Byn community until consolidation in 1985. Known for its close-knit atmosphere and dedicated teachers.",
+      "history": "Established in 1892, Lilla Byn Elementary School was built to serve the children of the mill workers and farmers in the area. The school maintained a traditional one-room schoolhouse format until the 1950s, when a second classroom was added. Despite its small size, the school produced many successful graduates who went on to university and professional careers. The building was converted into a community center after closure.",
+      "teachers": []
+    },
+    {
+      "id": "school-3",
+      "name": "County Regional High School",
+      "location": "County Town",
+      "founded": 1920,
+      "closed": null,
+      "type": "High School",
+      "description": "The main secondary school serving the entire county, offering comprehensive education and preparing students for university.",
+      "history": "County Regional High School was established in 1920 to provide secondary education to students from all villages in the region. The school has grown from an initial enrollment of 40 students to over 300 today. It offers a full curriculum including sciences, humanities, arts, and vocational training. Many notable community members graduated from this institution.",
+      "teachers": [
+        {
+          "personId": "person-3",
+          "yearsActive": "1995-2010",
+          "subjects": ["Physics", "Mathematics", "Engineering"]
+        }
+      ]
+    },
+    {
+      "id": "school-4",
+      "name": "Forest Village School",
+      "location": "Forest Village",
+      "founded": 1905,
+      "closed": 1995,
+      "type": "Primary School",
+      "description": "A rural school located in the heart of the forest region, serving logging and forestry families.",
+      "history": "Forest Village School was built in 1905 to serve the children of forestry workers and their families. The school was known for its outdoor education program, taking advantage of the surrounding forest environment. Students learned traditional forest crafts alongside standard academics. The school closed in 1995 due to declining enrollment as forestry operations modernized.",
+      "teachers": []
+    },
+    {
+      "id": "school-5",
+      "name": "Coastal Academy",
+      "location": "Coastal Town",
+      "founded": 1910,
+      "closed": null,
+      "type": "Secondary School",
+      "description": "A prestigious academy near the coast, known for maritime studies and college preparation.",
+      "history": "Founded in 1910, Coastal Academy has long been recognized for academic excellence. The school was originally established by a group of wealthy merchants to provide quality education to their children. Over time, it became accessible to all county residents. The school is particularly known for its maritime studies program and strong university placement record.",
+      "teachers": []
+    },
+    {
+      "id": "school-6",
+      "name": "Village Consolidated School",
+      "location": "Central Village",
+      "founded": 1970,
+      "closed": null,
+      "type": "Combined Primary/Secondary",
+      "description": "A modern consolidated school serving multiple small villages, combining elementary and middle school education.",
+      "history": "Created in 1970 as part of a county-wide consolidation effort, this school brought together students from five small villages that previously had one-room schoolhouses. The modern facility includes science labs, a library, gymnasium, and computer rooms. The consolidation was initially controversial but has provided students with enhanced educational opportunities and resources.",
+      "teachers": []
+    },
+    {
+      "id": "school-7",
+      "name": "Historic Grammar School",
+      "location": "Old Town",
+      "founded": 1850,
+      "closed": 1950,
+      "type": "Grammar School",
+      "description": "The county's first formal educational institution, established in the mid-19th century.",
+      "history": "Historic Grammar School holds the distinction of being the county's first formal school, established in 1850 by a group of educated settlers. The school followed the classical grammar school model, emphasizing Latin, Greek, literature, and rhetoric. It served as the primary pathway to university for county residents until the expansion of public education in the early 20th century. The building now houses the county historical museum.",
+      "teachers": []
+    },
+    {
+      "id": "school-8",
+      "name": "New Community School",
+      "location": "New Development",
+      "founded": 2005,
+      "closed": null,
+      "type": "Primary School",
+      "description": "The newest school in the county, built to serve a growing suburban development.",
+      "history": "New Community School opened in 2005 to accommodate the growing population in the county's newest residential area. The school features modern architecture, advanced technology integration, and environmentally sustainable design. It represents the latest in educational philosophy and practice, while maintaining connections to the county's rich educational heritage.",
+      "teachers": []
+    }
+  ]
+}
