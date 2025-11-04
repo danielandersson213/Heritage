@@ -1,0 +1,301 @@
+{
+  "booklets": [
+    {
+      "id": "booklet-2024",
+      "year": 2024,
+      "title": "Annual Historical Review 2024",
+      "coverImage": null,
+      "description": "A comprehensive look at community heritage and recent historical findings",
+      "articles": [
+        {
+          "id": "article-2024-1",
+          "title": "The Evolution of Village Architecture",
+          "author": "Anna Bergström",
+          "keywords": ["architecture", "villages", "buildings", "heritage"],
+          "pageStart": 3,
+          "pageCount": 8,
+          "summary": "An exploration of architectural styles across our villages from the 1800s to present day"
+        },
+        {
+          "id": "article-2024-2",
+          "title": "Memories of the Old Cinema",
+          "author": "Erik Lundqvist",
+          "keywords": ["cinema", "entertainment", "memories", "1950s"],
+          "pageStart": 11,
+          "pageCount": 6,
+          "summary": "Personal recollections from community members who grew up watching films at our local cinema"
+        },
+        {
+          "id": "article-2024-3",
+          "title": "Family Trees: The Andersson Legacy",
+          "author": "Maria Karlsson",
+          "keywords": ["genealogy", "families", "andersson", "heritage"],
+          "pageStart": 17,
+          "pageCount": 12,
+          "summary": "Tracing one of the region's oldest families through five generations"
+        },
+        {
+          "id": "article-2024-4",
+          "title": "Lost Businesses of Stora Byn",
+          "author": "Johan Nilsson",
+          "keywords": ["businesses", "economy", "stora byn", "history"],
+          "pageStart": 29,
+          "pageCount": 5,
+          "summary": "Documenting the shops and services that once thrived in our largest village"
+        }
+      ]
+    },
+    {
+      "id": "booklet-2023",
+      "year": 2023,
+      "title": "Annual Historical Review 2023",
+      "coverImage": null,
+      "description": "Stories of resilience and community through the decades",
+      "articles": [
+        {
+          "id": "article-2023-1",
+          "title": "The Great Migration: Why They Left",
+          "author": "Sofia Svensson",
+          "keywords": ["emigration", "migration", "america", "families"],
+          "pageStart": 3,
+          "pageCount": 10,
+          "summary": "Understanding the reasons behind the mass emigration to America in the late 1800s"
+        },
+        {
+          "id": "article-2023-2",
+          "title": "Schools Through the Centuries",
+          "author": "Lars Johansson",
+          "keywords": ["education", "schools", "teachers", "children"],
+          "pageStart": 13,
+          "pageCount": 9,
+          "summary": "How education evolved from one-room schoolhouses to modern institutions"
+        },
+        {
+          "id": "article-2023-3",
+          "title": "Harvest Festivals and Traditions",
+          "author": "Ingrid Pettersson",
+          "keywords": ["traditions", "festivals", "agriculture", "culture"],
+          "pageStart": 22,
+          "pageCount": 7,
+          "summary": "Annual celebrations that marked the agricultural calendar and brought communities together"
+        },
+        {
+          "id": "article-2023-4",
+          "title": "The Timber Industry Boom",
+          "author": "Gustav Eriksson",
+          "keywords": ["industry", "timber", "economy", "forestry"],
+          "pageStart": 29,
+          "pageCount": 8,
+          "summary": "How the logging industry shaped our region's economy and landscape"
+        },
+        {
+          "id": "article-2023-5",
+          "title": "Women in Local Politics",
+          "author": "Karin Lindström",
+          "keywords": ["politics", "women", "leadership", "history"],
+          "pageStart": 37,
+          "pageCount": 6,
+          "summary": "Pioneering women who broke barriers in local government and civic leadership"
+        }
+      ]
+    },
+    {
+      "id": "booklet-2022",
+      "year": 2022,
+      "title": "Annual Historical Review 2022",
+      "coverImage": null,
+      "description": "Preserving memories of everyday life in times past",
+      "articles": [
+        {
+          "id": "article-2022-1",
+          "title": "The Railway Connection",
+          "author": "Anders Holm",
+          "keywords": ["railway", "transportation", "infrastructure", "progress"],
+          "pageStart": 3,
+          "pageCount": 11,
+          "summary": "How the arrival of the railway transformed our communities and connected us to the wider world"
+        },
+        {
+          "id": "article-2022-2",
+          "title": "Traditional Crafts and Artisans",
+          "author": "Helena Forsberg",
+          "keywords": ["crafts", "artisans", "traditions", "skills"],
+          "pageStart": 14,
+          "pageCount": 8,
+          "summary": "Masters of blacksmithing, weaving, and other traditional skills that built our communities"
+        },
+        {
+          "id": "article-2022-3",
+          "title": "The Fire of 1923",
+          "author": "Martin Åström",
+          "keywords": ["disaster", "fire", "1923", "community"],
+          "pageStart": 22,
+          "pageCount": 6,
+          "summary": "A devastating fire and how the community rebuilt stronger than before"
+        },
+        {
+          "id": "article-2022-4",
+          "title": "Church Records and Family Research",
+          "author": "Emma Strandberg",
+          "keywords": ["genealogy", "church", "records", "research"],
+          "pageStart": 28,
+          "pageCount": 10,
+          "summary": "A guide to using historical church records for family history research"
+        }
+      ]
+    },
+    {
+      "id": "booklet-2021",
+      "year": 2021,
+      "title": "Annual Historical Review 2021",
+      "coverImage": null,
+      "description": "Celebrating heritage and preserving stories for future generations",
+      "articles": [
+        {
+          "id": "article-2021-1",
+          "title": "Nicknames and Their Origins",
+          "author": "Per Lindqvist",
+          "keywords": ["nicknames", "culture", "identity", "folklore"],
+          "pageStart": 3,
+          "pageCount": 9,
+          "summary": "The fascinating stories behind traditional family and personal nicknames"
+        },
+        {
+          "id": "article-2021-2",
+          "title": "The Mill Workers' Lives",
+          "author": "Birgitta Andersson",
+          "keywords": ["mills", "workers", "labor", "industry"],
+          "pageStart": 12,
+          "pageCount": 7,
+          "summary": "Daily life and working conditions at the water mills that powered our economy"
+        },
+        {
+          "id": "article-2021-3",
+          "title": "Music and Dance Traditions",
+          "author": "Oskar Wallin",
+          "keywords": ["music", "dance", "culture", "entertainment"],
+          "pageStart": 19,
+          "pageCount": 8,
+          "summary": "Folk music, village dances, and the social gatherings that enriched community life"
+        },
+        {
+          "id": "article-2021-4",
+          "title": "The Photographer's Archives",
+          "author": "Lisa Nordström",
+          "keywords": ["photography", "archives", "visual history", "documentation"],
+          "pageStart": 27,
+          "pageCount": 12,
+          "summary": "Exploring the photographic collection that captures a century of community life"
+        },
+        {
+          "id": "article-2021-5",
+          "title": "War Years: Home Front Stories",
+          "author": "Nils Bergman",
+          "keywords": ["war", "world war", "home front", "history"],
+          "pageStart": 39,
+          "pageCount": 10,
+          "summary": "How our communities endured and supported each other during wartime"
+        }
+      ]
+    },
+    {
+      "id": "booklet-2020",
+      "year": 2020,
+      "title": "Annual Historical Review 2020",
+      "coverImage": null,
+      "description": "Documenting the past to understand our present",
+      "articles": [
+        {
+          "id": "article-2020-1",
+          "title": "The Founding Families",
+          "author": "Margareta Olsson",
+          "keywords": ["families", "founders", "settlement", "pioneers"],
+          "pageStart": 3,
+          "pageCount": 14,
+          "summary": "The first families who settled this region and established our communities"
+        },
+        {
+          "id": "article-2020-2",
+          "title": "Agricultural Innovations",
+          "author": "Carl-Johan Gustafsson",
+          "keywords": ["agriculture", "farming", "innovation", "technology"],
+          "pageStart": 17,
+          "pageCount": 8,
+          "summary": "How farming methods evolved from traditional techniques to modern practices"
+        },
+        {
+          "id": "article-2020-3",
+          "title": "The Old Post Routes",
+          "author": "Eva Mattsson",
+          "keywords": ["mail", "post", "communication", "routes"],
+          "pageStart": 25,
+          "pageCount": 6,
+          "summary": "Historic postal routes and the carriers who connected our isolated villages"
+        },
+        {
+          "id": "article-2020-4",
+          "title": "Confirmand Traditions",
+          "author": "Kristina Holmgren",
+          "keywords": ["religion", "confirmand", "church", "youth"],
+          "pageStart": 31,
+          "pageCount": 7,
+          "summary": "The significance of confirmation ceremonies in community and family life"
+        }
+      ]
+    },
+    {
+      "id": "booklet-2019",
+      "year": 2019,
+      "title": "Annual Historical Review 2019",
+      "coverImage": null,
+      "description": "Unearthing forgotten stories and honoring our ancestors",
+      "articles": [
+        {
+          "id": "article-2019-1",
+          "title": "The Blacksmith's Art",
+          "author": "Robert Edlund",
+          "keywords": ["blacksmith", "crafts", "trades", "metalwork"],
+          "pageStart": 3,
+          "pageCount": 10,
+          "summary": "The essential role of blacksmiths in village life and their enduring craft"
+        },
+        {
+          "id": "article-2019-2",
+          "title": "Midwives and Healers",
+          "author": "Annika Persson",
+          "keywords": ["medicine", "midwives", "healthcare", "women"],
+          "pageStart": 13,
+          "pageCount": 9,
+          "summary": "Women who provided essential healthcare before modern medical facilities"
+        },
+        {
+          "id": "article-2019-3",
+          "title": "The Cooperative Movement",
+          "author": "Stefan Danielsson",
+          "keywords": ["cooperatives", "economy", "community", "organization"],
+          "pageStart": 22,
+          "pageCount": 8,
+          "summary": "How cooperative stores and organizations empowered rural communities"
+        },
+        {
+          "id": "article-2019-4",
+          "title": "Children's Games and Pastimes",
+          "author": "Ulla Sandström",
+          "keywords": ["children", "games", "play", "childhood"],
+          "pageStart": 30,
+          "pageCount": 6,
+          "summary": "Traditional games and activities that entertained generations of children"
+        },
+        {
+          "id": "article-2019-5",
+          "title": "The Stone Walls",
+          "author": "Bengt Nyström",
+          "keywords": ["stone walls", "landscape", "agriculture", "heritage"],
+          "pageStart": 36,
+          "pageCount": 7,
+          "summary": "The ancient stone walls that define our landscape and tell stories of hard labor"
+        }
+      ]
+    }
+  ]
+}
