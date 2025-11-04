@@ -500,6 +500,35 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Items routes
+  app.get("/api/items", async (req, res) => {
+    try {
+      const itemsPath = path.join(process.cwd(), "data", "items", "items.json");
+      const fileContent = await readFile(itemsPath, "utf-8");
+      const data = JSON.parse(fileContent);
+      res.json(data.items);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch items data" });
+    }
+  });
+
+  app.get("/api/items/:id", async (req, res) => {
+    try {
+      const itemsPath = path.join(process.cwd(), "data", "items", "items.json");
+      const fileContent = await readFile(itemsPath, "utf-8");
+      const data = JSON.parse(fileContent);
+      const item = data.items.find((i: any) => i.id === req.params.id);
+      
+      if (!item) {
+        return res.status(404).json({ error: "Item not found" });
+      }
+      
+      res.json(item);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch item" });
+    }
+  });
+
   const httpServer = createServer(app);
   return httpServer;
 }
