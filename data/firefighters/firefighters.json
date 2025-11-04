@@ -1,0 +1,475 @@
+{
+  "history": [
+    {
+      "year": 1912,
+      "description": "Formation of the volunteer fire brigade with 12 founding members. First fire station established in Stora Byn with basic hand-operated pump equipment."
+    },
+    {
+      "year": 1913,
+      "description": "Acquisition of first horse-drawn fire wagon. Brigade responded to 3 structure fires during the year."
+    },
+    {
+      "year": 1920,
+      "description": "Brigade expanded to 18 members. New equipment storage building constructed next to the original station."
+    },
+    {
+      "year": 1925,
+      "description": "First motorized fire truck purchased, replacing the horse-drawn wagon. Significant improvement in response times to outlying villages."
+    },
+    {
+      "year": 1930,
+      "description": "Installation of the first telephone line to the fire station, enabling faster emergency response coordination."
+    },
+    {
+      "year": 1935,
+      "description": "Brigade membership reached 24 volunteers. New protective gear acquired for all active members."
+    },
+    {
+      "year": 1940,
+      "description": "Wartime challenges with limited fuel and equipment. Brigade maintained readiness despite resource constraints."
+    },
+    {
+      "year": 1945,
+      "description": "Post-war modernization begins. Second motorized truck added to fleet. Training program established for new recruits."
+    },
+    {
+      "year": 1950,
+      "description": "New central fire station opened to serve multiple villages. Modern equipment includes improved water pumps and hoses."
+    },
+    {
+      "year": 1955,
+      "description": "Radio communication system installed in all fire vehicles. Mutual aid agreement signed with neighboring districts."
+    },
+    {
+      "year": 1957,
+      "description": "Brigade celebrated 45th anniversary. Membership at 30 active volunteers. Fleet includes 3 fire trucks and 1 rescue vehicle."
+    }
+  ],
+  "incidents": [
+    {
+      "id": "incident-1958-1",
+      "year": 1958,
+      "date": "1958-03-15",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "Stora Byn - Main Street",
+      "description": "Barn fire at Andersson farm, livestock evacuated safely, structure total loss",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1958-2",
+      "year": 1958,
+      "date": "1958-07-22",
+      "dateEnd": null,
+      "type": "Forest Fire",
+      "location": "Forest area near Lilla Byn",
+      "description": "Small forest fire contained after 6 hours, 2 hectares burned",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1960-1",
+      "year": 1960,
+      "date": "1960-01-10",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "County Town - Industrial District",
+      "description": "Factory fire, extensive damage to manufacturing equipment",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1965-1",
+      "year": 1965,
+      "date": "1965-06-12",
+      "dateEnd": "1965-06-14",
+      "type": "Forest Fire",
+      "location": "Northern forest region",
+      "description": "Large forest fire requiring mutual aid from 3 districts, 45 hectares burned",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1970-1",
+      "year": 1970,
+      "date": "1970-04-03",
+      "dateEnd": null,
+      "type": "Vehicle Fire",
+      "location": "Highway 12",
+      "description": "Truck fire, cargo of timber saved",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1970-2",
+      "year": 1970,
+      "date": "1970-09-28",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "Forest Village",
+      "description": "Residential house fire, family evacuated, partial damage",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1975-1",
+      "year": 1975,
+      "date": "1975-02-17",
+      "dateEnd": null,
+      "type": "Rescue",
+      "location": "Lake Stora",
+      "description": "Ice rescue operation, two people saved from thin ice",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1975-2",
+      "year": 1975,
+      "date": "1975-08-05",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "Stora Byn",
+      "description": "Chimney fire, quickly extinguished, minimal damage",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1975-3",
+      "year": 1975,
+      "date": "1975-11-20",
+      "dateEnd": null,
+      "type": "Vehicle Fire",
+      "location": "Central Village",
+      "description": "Car fire in parking area, contained before spread",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1980-1",
+      "year": 1980,
+      "date": "1980-05-10",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "Coastal Town",
+      "description": "Warehouse fire, significant property damage",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1980-2",
+      "year": 1980,
+      "date": "1980-07-15",
+      "dateEnd": "1980-07-17",
+      "type": "Forest Fire",
+      "location": "Eastern forest area",
+      "description": "Extended forest fire during drought period, 30 hectares affected",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1985-1",
+      "year": 1985,
+      "date": "1985-03-22",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "New Development",
+      "description": "Construction site fire, building materials lost",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1985-2",
+      "year": 1985,
+      "date": "1985-06-08",
+      "dateEnd": null,
+      "type": "Rescue",
+      "location": "Highway 12",
+      "description": "Traffic accident extraction, 3 people freed from vehicles",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1985-3",
+      "year": 1985,
+      "date": "1985-10-14",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "Stora Byn",
+      "description": "Electrical fire in commercial building, quickly controlled",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1990-1",
+      "year": 1990,
+      "date": "1990-01-25",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "Old Town",
+      "description": "Historic building fire, restoration required",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1990-2",
+      "year": 1990,
+      "date": "1990-04-12",
+      "dateEnd": null,
+      "type": "Hazmat",
+      "location": "Industrial area",
+      "description": "Chemical spill contained, area evacuated temporarily",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1990-3",
+      "year": 1990,
+      "date": "1990-08-30",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "County Town",
+      "description": "Apartment building fire, all residents evacuated safely",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1995-1",
+      "year": 1995,
+      "date": "1995-02-08",
+      "dateEnd": null,
+      "type": "Rescue",
+      "location": "Mountain road",
+      "description": "Vehicle rescue in winter storm, family trapped overnight",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1995-2",
+      "year": 1995,
+      "date": "1995-05-20",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "Coastal Academy",
+      "description": "School laboratory fire, damage contained to one room",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1995-3",
+      "year": 1995,
+      "date": "1995-09-15",
+      "dateEnd": null,
+      "type": "Forest Fire",
+      "location": "Southern forest",
+      "description": "Lightning-caused forest fire, 12 hectares burned",
+      "casualties": 0
+    },
+    {
+      "id": "incident-1995-4",
+      "year": 1995,
+      "date": "1995-12-03",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "Central Village",
+      "description": "Christmas tree fire, early detection prevented major damage",
+      "casualties": 0
+    },
+    {
+      "id": "incident-2000-1",
+      "year": 2000,
+      "date": "2000-03-15",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "New Development",
+      "description": "Modern residential fire, sprinkler system aided suppression",
+      "casualties": 0
+    },
+    {
+      "id": "incident-2000-2",
+      "year": 2000,
+      "date": "2000-06-22",
+      "dateEnd": null,
+      "type": "Vehicle Fire",
+      "location": "Highway 12",
+      "description": "Multiple vehicle accident with fire, coordinated emergency response",
+      "casualties": 2
+    },
+    {
+      "id": "incident-2000-3",
+      "year": 2000,
+      "date": "2000-09-10",
+      "dateEnd": null,
+      "type": "Rescue",
+      "location": "Lake Stora",
+      "description": "Boat rescue operation during storm",
+      "casualties": 0
+    },
+    {
+      "id": "incident-2003-1",
+      "year": 2003,
+      "date": "2003-04-18",
+      "dateEnd": null,
+      "type": "Structure Fire",
+      "location": "Stora Byn",
+      "description": "Commercial kitchen fire, thermal imaging used for hot spot detection",
+      "casualties": 0
+    },
+    {
+      "id": "incident-2003-2",
+      "year": 2003,
+      "date": "2003-07-25",
+      "dateEnd": "2003-07-26",
+      "type": "Forest Fire",
+      "location": "Western forest region",
+      "description": "Large wildfire during heat wave, aerial support requested",
+      "casualties": 0
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-1",
+      "name": "Self-Contained Breathing Apparatus (SCBA)",
+      "category": "Protective Equipment",
+      "quantity": 15,
+      "yearAcquired": 2001,
+      "description": "Modern breathing apparatus for toxic smoke environments, 30-minute air supply"
+    },
+    {
+      "id": "mat-2",
+      "name": "Thermal Imaging Camera",
+      "category": "Detection Equipment",
+      "quantity": 2,
+      "yearAcquired": 2003,
+      "description": "Advanced thermal imaging for locating hot spots and victims in zero visibility"
+    },
+    {
+      "id": "mat-3",
+      "name": "Hydraulic Rescue Tools (Jaws of Life)",
+      "category": "Rescue Equipment",
+      "quantity": 2,
+      "yearAcquired": 1998,
+      "description": "Hydraulic cutting and spreading tools for vehicle extrication"
+    },
+    {
+      "id": "mat-4",
+      "name": "Fire Hose - 2.5 inch",
+      "category": "Suppression Equipment",
+      "quantity": 500,
+      "yearAcquired": 2002,
+      "description": "High-pressure fire hose, various lengths, total 500 meters"
+    },
+    {
+      "id": "mat-5",
+      "name": "Ladder - 35 foot extension",
+      "category": "Access Equipment",
+      "quantity": 3,
+      "yearAcquired": 2000,
+      "description": "Aluminum extension ladders for multi-story building access"
+    },
+    {
+      "id": "mat-6",
+      "name": "Portable Water Pump",
+      "category": "Suppression Equipment",
+      "quantity": 4,
+      "yearAcquired": 1995,
+      "description": "Gasoline-powered portable pumps for rural water supply"
+    },
+    {
+      "id": "mat-7",
+      "name": "Hazmat Suits",
+      "category": "Protective Equipment",
+      "quantity": 8,
+      "yearAcquired": 2002,
+      "description": "Level A chemical protective suits for hazardous materials incidents"
+    },
+    {
+      "id": "mat-8",
+      "name": "Foam Concentrate",
+      "category": "Suppression Equipment",
+      "quantity": 200,
+      "yearAcquired": 2003,
+      "description": "Class B foam concentrate for fuel and chemical fires, 200 liters"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh-1",
+      "name": "Engine 1 - Scania P124",
+      "type": "Pumper Truck",
+      "yearAcquired": 2001,
+      "specifications": {
+        "waterCapacity": "2000 liters",
+        "pumpCapacity": "3000 liters/min",
+        "crew": "6 personnel",
+        "features": ["Foam system", "Deck gun", "Scene lighting"]
+      },
+      "status": "Active",
+      "photo": "engine1.png"
+    },
+    {
+      "id": "veh-2",
+      "name": "Ladder 1 - Volvo FL",
+      "type": "Aerial Ladder",
+      "yearAcquired": 1998,
+      "specifications": {
+        "ladderHeight": "30 meters",
+        "waterCapacity": "1000 liters",
+        "crew": "4 personnel",
+        "features": ["Hydraulic ladder", "Rescue basket", "Monitor nozzle"]
+      },
+      "status": "Active",
+      "photo": "ladder1.png"
+    },
+    {
+      "id": "veh-3",
+      "name": "Rescue 1 - Mercedes Sprinter",
+      "type": "Rescue Vehicle",
+      "yearAcquired": 2003,
+      "specifications": {
+        "crew": "4 personnel",
+        "features": ["Hydraulic tools", "Medical equipment", "Rope rescue gear", "Lighting tower"]
+      },
+      "status": "Active",
+      "photo": "rescue1.png"
+    },
+    {
+      "id": "veh-4",
+      "name": "Tanker 1 - Scania R143",
+      "type": "Water Tanker",
+      "yearAcquired": 1995,
+      "specifications": {
+        "waterCapacity": "8000 liters",
+        "pumpCapacity": "1500 liters/min",
+        "crew": "2 personnel",
+        "features": ["Portable tank", "Relay pumping capability"]
+      },
+      "status": "Active",
+      "photo": "tanker1.png"
+    },
+    {
+      "id": "veh-5",
+      "name": "Brush 1 - Land Rover Defender",
+      "type": "Wildland Fire Vehicle",
+      "yearAcquired": 2000,
+      "specifications": {
+        "waterCapacity": "400 liters",
+        "crew": "4 personnel",
+        "features": ["Off-road capability", "Quick attack pump", "Hand tools storage"]
+      },
+      "status": "Active",
+      "photo": "brush1.png"
+    }
+  ],
+  "photos": [
+    {
+      "id": "photo-1",
+      "title": "Original Fire Station 1912",
+      "year": 1912,
+      "description": "The first fire station building in Stora Byn with founding members and horse-drawn equipment",
+      "filename": "station_1912.png"
+    },
+    {
+      "id": "photo-2",
+      "title": "First Motorized Fire Truck 1925",
+      "year": 1925,
+      "description": "Brigade members with the newly acquired motorized fire truck, replacing the horse-drawn wagon",
+      "filename": "truck_1925.png"
+    },
+    {
+      "id": "photo-3",
+      "title": "Training Exercise 1950s",
+      "year": 1955,
+      "description": "Firefighters conducting training with the new equipment and modern techniques",
+      "filename": "training_1950s.png"
+    },
+    {
+      "id": "photo-4",
+      "title": "Modern Fleet 2003",
+      "year": 2003,
+      "description": "Current fire station with modern fleet of vehicles and equipment",
+      "filename": "fleet_2003.png"
+    }
+  ]
+}
