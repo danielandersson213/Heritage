@@ -4,7 +4,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Badge } from "@/components/ui/badge";
 import { Film, Calendar, BarChart3, Camera, Clock, Users } from "lucide-react";
 import { useState } from "react";
-import cinemaImage from "@assets/generated_images/Historic_local_cinema_exterior_2e4b5c67.png";
+import cinemaImage from "@assets/generated_images/Vintage_cinema_theater_facade_5c4d6592.png";
 
 interface MovieShowing {
   date: string;

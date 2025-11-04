@@ -17,6 +17,7 @@ import Emigrated from "@/pages/Emigrated";
 import Nicknames from "@/pages/Nicknames";
 import Schools from "@/pages/Schools";
 import Resources from "@/pages/Resources";
+import Cinema from "@/pages/Cinema";
 
 function Router() {
   return (
@@ -40,6 +41,7 @@ function Router() {
         {(params) => <VillageDetail />}
       </Route>
       <Route path="/school" component={Schools} />
+      <Route path="/cinema" component={Cinema} />
       <Route path="/resources" component={Resources} />
       <Route component={NotFound} />
     </Switch>
