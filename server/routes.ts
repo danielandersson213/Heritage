@@ -311,6 +311,67 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // People routes
+  app.get("/api/people", async (req, res) => {
+    try {
+      const filePath = path.join(process.cwd(), "data/people/people.json");
+      const fileContent = await readFile(filePath, "utf-8");
+      const data = JSON.parse(fileContent);
+      
+      const { search } = req.query;
+      
+      if (search && typeof search === 'string') {
+        const searchLower = search.toLowerCase();
+        const filtered = data.people.filter((person: any) => {
+          const fullName = `${person.firstName} ${person.lastName}`.toLowerCase();
+          const birthName = person.birthName ? person.birthName.toLowerCase() : '';
+          return fullName.includes(searchLower) || birthName.includes(searchLower);
+        });
+        res.json({ people: filtered });
+      } else {
+        res.json(data);
+      }
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch people" });
+    }
+  });
+
+  app.get("/api/people/:id", async (req, res) => {
+    try {
+      const filePath = path.join(process.cwd(), "data/people/people.json");
+      const fileContent = await readFile(filePath, "utf-8");
+      const data = JSON.parse(fileContent);
+      
+      const person = data.people.find((p: any) => p.id === req.params.id);
+      
+      if (!person) {
+        return res.status(404).json({ error: "Person not found" });
+      }
+      
+      // Helper to get person by id
+      const getPerson = (id: string) => data.people.find((p: any) => p.id === id);
+      
+      // Enrich with related people details
+      const enriched = {
+        ...person,
+        parentsDetails: {
+          father: person.parents.father ? getPerson(person.parents.father) : null,
+          mother: person.parents.mother ? getPerson(person.parents.mother) : null
+        },
+        siblingsDetails: person.siblings.map((id: string) => getPerson(id)).filter(Boolean),
+        marriagesDetails: person.marriages.map((marriage: any) => ({
+          ...marriage,
+          spouseDetails: getPerson(marriage.spouse),
+          childrenDetails: marriage.children.map((id: string) => getPerson(id)).filter(Boolean)
+        }))
+      };
+      
+      res.json(enriched);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch person" });
+    }
+  });
+
   const httpServer = createServer(app);
   return httpServer;
 }

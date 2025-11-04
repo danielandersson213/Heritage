@@ -1,0 +1,561 @@
+{
+  "people": [
+    {
+      "id": "person-1",
+      "firstName": "Anders",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1920-05-15",
+      "birthPlace": "Stora Byn",
+      "deathDate": "1995-12-20",
+      "deathPlace": "Stora Byn",
+      "occupation": "Farmer and Blacksmith",
+      "photo": null,
+      "biography": "Anders Andersson was a respected farmer and blacksmith who worked the family farm for over 50 years. He was known throughout the region for his skill in metalwork and his generous spirit. During the war years, he helped many families repair their farm equipment. He was also active in the local historical society and preserved many old farming techniques.",
+      "parents": {
+        "father": "person-10",
+        "mother": "person-11"
+      },
+      "siblings": ["person-12", "person-13"],
+      "marriages": [
+        {
+          "spouse": "person-2",
+          "marriageDate": "1945-06-10",
+          "marriagePlace": "Stora Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-3", "person-4", "person-5"],
+          "notes": "Met Karin at a harvest festival in 1944. They were married at Stora Byn Church and built their home on the family farm."
+        }
+      ]
+    },
+    {
+      "id": "person-2",
+      "firstName": "Karin",
+      "lastName": "Andersson",
+      "birthName": "Karlsson",
+      "birthDate": "1922-08-20",
+      "birthPlace": "Lilla Byn",
+      "deathDate": "2005-03-15",
+      "deathPlace": "Stora Byn",
+      "occupation": "Teacher and Homemaker",
+      "photo": null,
+      "biography": "Karin was a dedicated teacher who taught at the local school for 30 years. She was passionate about education and many of her former students went on to successful careers. She was also an accomplished weaver and her textiles were displayed at regional exhibitions.",
+      "parents": {
+        "father": "person-14",
+        "mother": "person-15"
+      },
+      "siblings": ["person-16"],
+      "marriages": [
+        {
+          "spouse": "person-1",
+          "marriageDate": "1945-06-10",
+          "marriagePlace": "Stora Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-3", "person-4", "person-5"],
+          "notes": "Met Anders at a harvest festival in 1944. They were married at Stora Byn Church and built their home on the family farm."
+        }
+      ]
+    },
+    {
+      "id": "person-3",
+      "firstName": "Erik",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1946-04-12",
+      "birthPlace": "Stora Byn",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Engineer",
+      "photo": null,
+      "biography": "Erik followed a different path than his parents, studying engineering at university. He worked for a major manufacturing company and held several patents. Despite his career in the city, he maintained close ties to the village and returned often.",
+      "parents": {
+        "father": "person-1",
+        "mother": "person-2"
+      },
+      "siblings": ["person-4", "person-5"],
+      "marriages": [
+        {
+          "spouse": "person-6",
+          "marriageDate": "1970-07-22",
+          "marriagePlace": "City Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-7", "person-8"],
+          "notes": "Met Anna while studying at university. They settled in the city but visited the village regularly."
+        }
+      ]
+    },
+    {
+      "id": "person-4",
+      "firstName": "Maria",
+      "lastName": "Johansson",
+      "birthName": "Andersson",
+      "birthDate": "1948-11-08",
+      "birthPlace": "Stora Byn",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Nurse",
+      "photo": null,
+      "biography": "Maria became a nurse and worked at the regional hospital for her entire career. She was known for her compassion and dedication to her patients. She married Johan Johansson and they raised their family in a nearby town.",
+      "parents": {
+        "father": "person-1",
+        "mother": "person-2"
+      },
+      "siblings": ["person-3", "person-5"],
+      "marriages": [
+        {
+          "spouse": "person-9",
+          "marriageDate": "1972-05-15",
+          "marriagePlace": "Stora Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-17"],
+          "notes": "Married Johan, a local carpenter. They built a beautiful home together."
+        }
+      ]
+    },
+    {
+      "id": "person-5",
+      "firstName": "Lars",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1952-02-28",
+      "birthPlace": "Stora Byn",
+      "deathDate": "2010-08-05",
+      "deathPlace": "Stora Byn",
+      "occupation": "Farmer",
+      "photo": null,
+      "biography": "Lars took over the family farm from his father Anders. He modernized many of the farming practices while still maintaining traditional values. He was an active member of the community and served on the village council for many years.",
+      "parents": {
+        "father": "person-1",
+        "mother": "person-2"
+      },
+      "siblings": ["person-3", "person-4"],
+      "marriages": [
+        {
+          "spouse": "person-18",
+          "marriageDate": "1975-06-20",
+          "marriagePlace": "Stora Byn Church",
+          "endDate": "1985-03-10",
+          "endReason": "Divorced",
+          "children": ["person-19"],
+          "notes": "First marriage ended in divorce after 10 years."
+        },
+        {
+          "spouse": "person-20",
+          "marriageDate": "1988-09-12",
+          "marriagePlace": "Lilla Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-21", "person-22"],
+          "notes": "Found happiness in his second marriage to Ingrid. They continued to run the family farm together."
+        }
+      ]
+    },
+    {
+      "id": "person-6",
+      "firstName": "Anna",
+      "lastName": "Andersson",
+      "birthName": "Lindström",
+      "birthDate": "1947-09-30",
+      "birthPlace": "Stockholm",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Architect",
+      "photo": null,
+      "biography": "Anna is an accomplished architect who designed several notable buildings in the region. She brought a modern perspective to traditional design.",
+      "parents": {
+        "father": null,
+        "mother": null
+      },
+      "siblings": [],
+      "marriages": [
+        {
+          "spouse": "person-3",
+          "marriageDate": "1970-07-22",
+          "marriagePlace": "City Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-7", "person-8"],
+          "notes": "Met Erik while studying at university. They settled in the city but visited the village regularly."
+        }
+      ]
+    },
+    {
+      "id": "person-7",
+      "firstName": "Gustav",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1972-03-15",
+      "birthPlace": "City",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Software Developer",
+      "photo": null,
+      "biography": "Gustav represents the modern generation, working in technology while maintaining an interest in his family's heritage.",
+      "parents": {
+        "father": "person-3",
+        "mother": "person-6"
+      },
+      "siblings": ["person-8"],
+      "marriages": []
+    },
+    {
+      "id": "person-8",
+      "firstName": "Sofia",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1975-11-22",
+      "birthPlace": "City",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Physician",
+      "photo": null,
+      "biography": "Sofia followed her grandmother Karin's passion for helping others, becoming a physician specializing in pediatrics.",
+      "parents": {
+        "father": "person-3",
+        "mother": "person-6"
+      },
+      "siblings": ["person-7"],
+      "marriages": []
+    },
+    {
+      "id": "person-9",
+      "firstName": "Johan",
+      "lastName": "Johansson",
+      "birthName": null,
+      "birthDate": "1946-07-10",
+      "birthPlace": "Nearby Town",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Carpenter",
+      "photo": null,
+      "biography": "Johan was a master carpenter whose work can still be seen throughout the region. He specialized in traditional wooden buildings and furniture.",
+      "parents": {
+        "father": null,
+        "mother": null
+      },
+      "siblings": [],
+      "marriages": [
+        {
+          "spouse": "person-4",
+          "marriageDate": "1972-05-15",
+          "marriagePlace": "Stora Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-17"],
+          "notes": "Married Maria Andersson. They built a beautiful home together."
+        }
+      ]
+    },
+    {
+      "id": "person-10",
+      "firstName": "Anders",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1885-03-20",
+      "birthPlace": "Stora Byn",
+      "deathDate": "1960-11-15",
+      "deathPlace": "Stora Byn",
+      "occupation": "Farmer",
+      "photo": null,
+      "biography": "The elder Anders Andersson established the family farm and passed it down through generations.",
+      "parents": {
+        "father": null,
+        "mother": null
+      },
+      "siblings": [],
+      "marriages": [
+        {
+          "spouse": "person-11",
+          "marriageDate": "1910-06-15",
+          "marriagePlace": "Stora Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-1", "person-12", "person-13"],
+          "notes": "A loving marriage that lasted 50 years."
+        }
+      ]
+    },
+    {
+      "id": "person-11",
+      "firstName": "Elsa",
+      "lastName": "Andersson",
+      "birthName": "Nilsson",
+      "birthDate": "1888-12-05",
+      "birthPlace": "Lilla Byn",
+      "deathDate": "1965-04-22",
+      "deathPlace": "Stora Byn",
+      "occupation": "Homemaker and Weaver",
+      "photo": null,
+      "biography": "Elsa was known for her beautiful woven textiles and her kind heart. She raised three children and helped countless neighbors.",
+      "parents": {
+        "father": null,
+        "mother": null
+      },
+      "siblings": [],
+      "marriages": [
+        {
+          "spouse": "person-10",
+          "marriageDate": "1910-06-15",
+          "marriagePlace": "Stora Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-1", "person-12", "person-13"],
+          "notes": "A loving marriage that lasted 50 years."
+        }
+      ]
+    },
+    {
+      "id": "person-12",
+      "firstName": "Sven",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1918-07-08",
+      "birthPlace": "Stora Byn",
+      "deathDate": "1942-09-12",
+      "deathPlace": "Unknown",
+      "occupation": "Soldier",
+      "photo": null,
+      "biography": "Sven served during the war years and was lost in service. He is remembered as a hero.",
+      "parents": {
+        "father": "person-10",
+        "mother": "person-11"
+      },
+      "siblings": ["person-1", "person-13"],
+      "marriages": []
+    },
+    {
+      "id": "person-13",
+      "firstName": "Ingrid",
+      "lastName": "Persson",
+      "birthName": "Andersson",
+      "birthDate": "1925-02-14",
+      "birthPlace": "Stora Byn",
+      "deathDate": "2008-06-30",
+      "deathPlace": "Nearby Town",
+      "occupation": "Shop Owner",
+      "photo": null,
+      "biography": "Ingrid ran a successful general store in a nearby town for over 40 years.",
+      "parents": {
+        "father": "person-10",
+        "mother": "person-11"
+      },
+      "siblings": ["person-1", "person-12"],
+      "marriages": []
+    },
+    {
+      "id": "person-14",
+      "firstName": "Karl",
+      "lastName": "Karlsson",
+      "birthName": null,
+      "birthDate": "1890-04-12",
+      "birthPlace": "Lilla Byn",
+      "deathDate": "1955-08-20",
+      "deathPlace": "Lilla Byn",
+      "occupation": "Miller",
+      "photo": null,
+      "biography": "Karl operated the village mill for many decades.",
+      "parents": {
+        "father": null,
+        "mother": null
+      },
+      "siblings": [],
+      "marriages": [
+        {
+          "spouse": "person-15",
+          "marriageDate": "1915-05-20",
+          "marriagePlace": "Lilla Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-2", "person-16"],
+          "notes": "Raised a family while running the mill."
+        }
+      ]
+    },
+    {
+      "id": "person-15",
+      "firstName": "Maja",
+      "lastName": "Karlsson",
+      "birthName": "Svensson",
+      "birthDate": "1893-10-30",
+      "birthPlace": "Lilla Byn",
+      "deathDate": "1970-12-15",
+      "deathPlace": "Lilla Byn",
+      "occupation": "Seamstress",
+      "photo": null,
+      "biography": "Maja was a skilled seamstress who made clothing for many families in the region.",
+      "parents": {
+        "father": null,
+        "mother": null
+      },
+      "siblings": [],
+      "marriages": [
+        {
+          "spouse": "person-14",
+          "marriageDate": "1915-05-20",
+          "marriagePlace": "Lilla Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-2", "person-16"],
+          "notes": "Raised a family while running the mill."
+        }
+      ]
+    },
+    {
+      "id": "person-16",
+      "firstName": "Per",
+      "lastName": "Karlsson",
+      "birthName": null,
+      "birthDate": "1920-01-25",
+      "birthPlace": "Lilla Byn",
+      "deathDate": "1998-03-10",
+      "deathPlace": "Lilla Byn",
+      "occupation": "Miller",
+      "photo": null,
+      "biography": "Per took over the family mill from his father and operated it until it closed in the 1980s.",
+      "parents": {
+        "father": "person-14",
+        "mother": "person-15"
+      },
+      "siblings": ["person-2"],
+      "marriages": []
+    },
+    {
+      "id": "person-17",
+      "firstName": "Anna",
+      "lastName": "Johansson",
+      "birthName": null,
+      "birthDate": "1975-08-18",
+      "birthPlace": "Nearby Town",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Veterinarian",
+      "photo": null,
+      "biography": "Anna became a veterinarian, caring for animals throughout the region.",
+      "parents": {
+        "father": "person-9",
+        "mother": "person-4"
+      },
+      "siblings": [],
+      "marriages": []
+    },
+    {
+      "id": "person-18",
+      "firstName": "Ulla",
+      "lastName": "Eriksson",
+      "birthName": null,
+      "birthDate": "1953-04-15",
+      "birthPlace": "Nearby Town",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Bank Clerk",
+      "photo": null,
+      "biography": "Ulla worked at the local bank for many years.",
+      "parents": {
+        "father": null,
+        "mother": null
+      },
+      "siblings": [],
+      "marriages": [
+        {
+          "spouse": "person-5",
+          "marriageDate": "1975-06-20",
+          "marriagePlace": "Stora Byn Church",
+          "endDate": "1985-03-10",
+          "endReason": "Divorced",
+          "children": ["person-19"],
+          "notes": "First marriage ended in divorce after 10 years."
+        }
+      ]
+    },
+    {
+      "id": "person-19",
+      "firstName": "Martin",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1978-11-03",
+      "birthPlace": "Stora Byn",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Teacher",
+      "photo": null,
+      "biography": "Martin followed in his grandmother's footsteps, becoming a teacher.",
+      "parents": {
+        "father": "person-5",
+        "mother": "person-18"
+      },
+      "siblings": ["person-21", "person-22"],
+      "marriages": []
+    },
+    {
+      "id": "person-20",
+      "firstName": "Ingrid",
+      "lastName": "Andersson",
+      "birthName": "Lundgren",
+      "birthDate": "1955-12-08",
+      "birthPlace": "Lilla Byn",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Farmer",
+      "photo": null,
+      "biography": "Ingrid brought new energy to the family farm and helped modernize operations.",
+      "parents": {
+        "father": null,
+        "mother": null
+      },
+      "siblings": [],
+      "marriages": [
+        {
+          "spouse": "person-5",
+          "marriageDate": "1988-09-12",
+          "marriagePlace": "Lilla Byn Church",
+          "endDate": null,
+          "endReason": null,
+          "children": ["person-21", "person-22"],
+          "notes": "Found happiness in marriage to Lars. They continued to run the family farm together."
+        }
+      ]
+    },
+    {
+      "id": "person-21",
+      "firstName": "Emma",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1990-05-22",
+      "birthPlace": "Stora Byn",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Graphic Designer",
+      "photo": null,
+      "biography": "Emma combines traditional values with modern creativity in her design work.",
+      "parents": {
+        "father": "person-5",
+        "mother": "person-20"
+      },
+      "siblings": ["person-19", "person-22"],
+      "marriages": []
+    },
+    {
+      "id": "person-22",
+      "firstName": "Oskar",
+      "lastName": "Andersson",
+      "birthName": null,
+      "birthDate": "1993-08-14",
+      "birthPlace": "Stora Byn",
+      "deathDate": null,
+      "deathPlace": null,
+      "occupation": "Agricultural Scientist",
+      "photo": null,
+      "biography": "Oskar studies sustainable farming practices and hopes to continue the family farming tradition with modern methods.",
+      "parents": {
+        "father": "person-5",
+        "mother": "person-20"
+      },
+      "siblings": ["person-19", "person-21"],
+      "marriages": []
+    }
+  ]
+}
