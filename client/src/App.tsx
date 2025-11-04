@@ -1,28 +1,47 @@
 import { Switch, Route } from "wouter";
+import { useState } from "react";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { ThemeProvider } from "@/components/ThemeProvider";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { SearchModal } from "@/components/SearchModal";
 import NotFound from "@/pages/not-found";
+import Home from "@/pages/Home";
+import Villages from "@/pages/Villages";
+import VillageDetail from "@/pages/VillageDetail";
 
 function Router() {
   return (
     <Switch>
-      {/* Add pages below */}
-      {/* <Route path="/" component={Home}/> */}
-      {/* Fallback to 404 */}
+      <Route path="/" component={Home} />
+      <Route path="/villages" component={Villages} />
+      <Route path="/villages/:id" component={VillageDetail} />
       <Route component={NotFound} />
     </Switch>
   );
 }
 
 function App() {
+  const [searchOpen, setSearchOpen] = useState(false);
+
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Toaster />
-        <Router />
-      </TooltipProvider>
+      <ThemeProvider>
+        <TooltipProvider>
+          <div className="flex min-h-screen flex-col">
+            <Header onSearchClick={() => setSearchOpen(true)} />
+            <main className="flex-1">
+              <Router />
+            </main>
+            <Footer />
+          </div>
+          <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
+          <Toaster />
+        </TooltipProvider>
+      </ThemeProvider>
     </QueryClientProvider>
   );
 }
