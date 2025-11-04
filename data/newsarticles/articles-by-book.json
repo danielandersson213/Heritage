@@ -1,0 +1,183 @@
+{
+  "books": [
+    {
+      "id": "book-1",
+      "title": "Scrapbook Volume 1: Local Events 1950-1960",
+      "description": "Collection of newspaper clippings covering major local events from the 1950s",
+      "yearRange": "1950-1960",
+      "articles": [
+        {
+          "title": "New School Building Opens Its Doors",
+          "category": "Education",
+          "keywords": ["school", "education", "construction", "community"],
+          "date": "1952-09-15",
+          "magazine": "The Local Gazette"
+        },
+        {
+          "title": "Village Cinema Grand Opening Draws Crowds",
+          "category": "Entertainment",
+          "keywords": ["cinema", "movies", "entertainment", "opening"],
+          "date": "1953-03-20",
+          "magazine": "Regional News Weekly"
+        },
+        {
+          "title": "Annual Harvest Festival Celebrates Bumper Crop",
+          "category": "Agriculture",
+          "keywords": ["harvest", "festival", "farming", "celebration"],
+          "date": "1954-10-12",
+          "magazine": "County Observer"
+        },
+        {
+          "title": "Local Fire Brigade Receives New Equipment",
+          "category": "Public Safety",
+          "keywords": ["firefighters", "equipment", "safety", "community service"],
+          "date": "1956-05-08",
+          "magazine": "The Local Gazette"
+        },
+        {
+          "title": "Railway Station Celebrates 50th Anniversary",
+          "category": "Transportation",
+          "keywords": ["railway", "anniversary", "transportation", "history"],
+          "date": "1958-07-22",
+          "magazine": "Regional News Weekly"
+        }
+      ]
+    },
+    {
+      "id": "book-2",
+      "title": "Scrapbook Volume 2: Community Life 1960-1970",
+      "description": "Newspaper clippings documenting daily life and community events during the 1960s",
+      "yearRange": "1960-1970",
+      "articles": [
+        {
+          "title": "New Town Hall Dedication Ceremony",
+          "category": "Government",
+          "keywords": ["government", "town hall", "ceremony", "civic"],
+          "date": "1962-04-15",
+          "magazine": "County Observer"
+        },
+        {
+          "title": "High School Sports Team Wins Regional Championship",
+          "category": "Sports",
+          "keywords": ["sports", "school", "championship", "youth"],
+          "date": "1964-11-30",
+          "magazine": "Sports Weekly"
+        },
+        {
+          "title": "Local Library Expansion Project Announced",
+          "category": "Education",
+          "keywords": ["library", "education", "books", "expansion"],
+          "date": "1965-08-10",
+          "magazine": "The Local Gazette"
+        },
+        {
+          "title": "Summer Fair Attracts Record Attendance",
+          "category": "Events",
+          "keywords": ["fair", "summer", "community", "attendance"],
+          "date": "1967-07-20",
+          "magazine": "Regional News Weekly"
+        },
+        {
+          "title": "Historic Church Undergoes Restoration",
+          "category": "Heritage",
+          "keywords": ["church", "restoration", "heritage", "preservation"],
+          "date": "1969-03-12",
+          "magazine": "Heritage Monthly"
+        },
+        {
+          "title": "Village Population Reaches New Milestone",
+          "category": "Demographics",
+          "keywords": ["population", "growth", "census", "community"],
+          "date": "1969-12-01",
+          "magazine": "County Observer"
+        }
+      ]
+    },
+    {
+      "id": "book-3",
+      "title": "Scrapbook Volume 3: Modern Era 1970-1980",
+      "description": "Collection of articles from the transformative decade of the 1970s",
+      "yearRange": "1970-1980",
+      "articles": [
+        {
+          "title": "New Shopping Center Opens Downtown",
+          "category": "Business",
+          "keywords": ["shopping", "business", "retail", "development"],
+          "date": "1971-06-18",
+          "magazine": "Business Herald"
+        },
+        {
+          "title": "Environmental Committee Formed to Protect Local Wetlands",
+          "category": "Environment",
+          "keywords": ["environment", "wetlands", "conservation", "activism"],
+          "date": "1973-04-22",
+          "magazine": "Green Living Magazine"
+        },
+        {
+          "title": "Village Celebrates Bicentennial with Week-Long Festival",
+          "category": "Events",
+          "keywords": ["bicentennial", "celebration", "history", "festival"],
+          "date": "1976-07-04",
+          "magazine": "The Local Gazette"
+        },
+        {
+          "title": "Youth Center Provides Activities for Teenagers",
+          "category": "Youth",
+          "keywords": ["youth", "teenagers", "community center", "activities"],
+          "date": "1977-09-05",
+          "magazine": "Regional News Weekly"
+        },
+        {
+          "title": "Local Artist's Work Featured in National Exhibition",
+          "category": "Arts & Culture",
+          "keywords": ["art", "artist", "exhibition", "culture"],
+          "date": "1978-11-14",
+          "magazine": "Arts Review"
+        }
+      ]
+    },
+    {
+      "id": "book-4",
+      "title": "Scrapbook Volume 4: Special Collections",
+      "description": "Miscellaneous articles of historical significance from various periods",
+      "yearRange": "1945-1995",
+      "articles": [
+        {
+          "title": "War Veterans Memorial Unveiled",
+          "category": "Heritage",
+          "keywords": ["memorial", "veterans", "war", "remembrance"],
+          "date": "1947-11-11",
+          "magazine": "The Local Gazette"
+        },
+        {
+          "title": "Floods Devastate Region, Community Rallies",
+          "category": "Natural Disasters",
+          "keywords": ["flood", "disaster", "community", "recovery"],
+          "date": "1968-03-25",
+          "magazine": "Emergency News"
+        },
+        {
+          "title": "Century-Old Oak Tree Designated Protected Landmark",
+          "category": "Environment",
+          "keywords": ["tree", "landmark", "conservation", "heritage"],
+          "date": "1982-05-30",
+          "magazine": "Heritage Monthly"
+        },
+        {
+          "title": "Former Mayor Celebrates 90th Birthday",
+          "category": "People",
+          "keywords": ["mayor", "birthday", "politics", "community leader"],
+          "date": "1985-08-15",
+          "magazine": "County Observer"
+        },
+        {
+          "title": "Time Capsule Buried for Future Generations",
+          "category": "Events",
+          "keywords": ["time capsule", "future", "history", "preservation"],
+          "date": "1990-01-01",
+          "magazine": "Regional News Weekly"
+        }
+      ]
+    }
+  ]
+}
