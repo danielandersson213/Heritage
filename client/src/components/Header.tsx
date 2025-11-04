@@ -55,7 +55,7 @@ export function Header({ onSearchClick }: { onSearchClick: () => void }) {
             </span>
           </Link>
 
-          <div className="relative hidden md:flex">
+          <div className="hidden md:flex">
             <NavigationMenu>
               <NavigationMenuList>
                 {Object.entries(sections).map(([category, items]) => (
@@ -83,7 +83,7 @@ export function Header({ onSearchClick }: { onSearchClick: () => void }) {
                   </NavigationMenuItem>
                 ))}
               </NavigationMenuList>
-              <NavigationMenuViewport />
+              <NavigationMenuViewport className="top-full" />
             </NavigationMenu>
           </div>
 
