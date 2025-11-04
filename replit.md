@@ -14,7 +14,7 @@ Preferred communication style: Simple, everyday language.
 
 **Framework**: React 18 with TypeScript on Vite.
 **UI Component System**: shadcn/ui (Radix UI) for accessible, customizable components, emphasizing a heritage-modern design with specific typography (Playfair Display, Source Serif Pro, Inter) and responsive layouts using Tailwind CSS. Supports light/dark mode with tabs for organizing complex data.
-**Routing**: Wouter for client-side navigation across various historical categories (Villages, Cinema, News Articles, Booklets, People, Schools, Firefighters, etc.).
+**Routing**: Wouter for client-side navigation across various historical categories (Villages, Cinema, News Articles, Booklets, People, Schools, Firefighters, Emigrated, etc.).
 **State Management**: TanStack Query for server state caching and updates; minimal client-side state.
 **Form Handling**: React Hook Form with Zod for type-safe forms and validation.
 **Styling Strategy**: Tailwind CSS for utility-first styling, custom CSS variables for theming, and responsive design with elevation utilities for interactivity.
@@ -22,7 +22,7 @@ Preferred communication style: Simple, everyday language.
 ### Backend Architecture
 
 **Server Framework**: Express.js with TypeScript, serving both API and static assets.
-**API Design**: RESTful API with resource-based endpoints for villages, cinema data, news articles, booklets, schools, people, firefighters, and general items, including a cross-category search.
+**API Design**: RESTful API with resource-based endpoints for villages, cinema data, news articles, booklets, schools, people, firefighters, emigrated, and general items, including a cross-category search.
 **Request/Response Flow**: JSON body parsing, request logging, Zod schema validation, and type-safe responses.
 **Error Handling**: Centralized error handling with appropriate HTTP status codes.
 
@@ -36,6 +36,7 @@ Preferred communication style: Simple, everyday language.
 **People Data**: JSON file for comprehensive genealogical records, including family relationships and marriages.
 **Schools Data**: JSON file for 8 historical schools, including enriched teacher details.
 **Firefighters Data**: JSON file containing historical records (1912-1957), incident reports (1958-2003 with multiple per year and date ranges), materials/equipment inventory from 2003, fleet vehicles with specifications, and historical photographs.
+**Emigrated Data**: JSON file with 45 emigration records spanning 1852-1955, including emigration year, personal information (name, birth year, age), occupation, origin village, and destination notes documenting community members who emigrated primarily to America.
 **CSV Parsing**: Uses `csv-parse` for efficient data processing.
 **Type Safety**: Shared schema definitions via `drizzle-zod` for end-to-end type safety.
 
