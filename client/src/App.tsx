@@ -22,11 +22,23 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
-      <Route path="/villages" component={Villages} />
       <Route path="/villages/:id" component={VillageDetail} />
+      <Route path="/villages" component={Villages} />
+      <Route path="/confirmands/:id">
+        {(params) => <VillageDetail />}
+      </Route>
       <Route path="/confirmands" component={Confirmands} />
+      <Route path="/emigrated/:id">
+        {(params) => <VillageDetail />}
+      </Route>
       <Route path="/emigrated" component={Emigrated} />
+      <Route path="/nicknames/:id">
+        {(params) => <VillageDetail />}
+      </Route>
       <Route path="/nicknames" component={Nicknames} />
+      <Route path="/school/:id">
+        {(params) => <VillageDetail />}
+      </Route>
       <Route path="/school" component={Schools} />
       <Route path="/resources" component={Resources} />
       <Route component={NotFound} />
